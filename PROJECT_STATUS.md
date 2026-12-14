@@ -6,7 +6,7 @@ Project ID: TQL-001
 Start date: 2026-12-14
 Version: 0.2.0
 Current phase: Implementation
-Progress: 12/31 tasks (38.7%)
+Progress: 13/31 tasks (41.9%)
 
 ## Completed Phases
 
@@ -112,6 +112,15 @@ No empirical findings have been established.
 - Package metadata defined in pyproject.toml.
 - Preliminary smoke tests passed in the local environment.
 - Functional contract traceability documented.
-- Formal test suites and independent oracles remain pending.
+- Boundary-focused and property-based research inputs remain pending.
 - No main experimental data collected.
-- Next task: TASK-013 - Unit Testing.
+- TASK-013: Unit testing and independent reference oracles implemented.
+
+- Three specification-derived reference oracles implemented.
+- Forty independently specified contract fixtures documented.
+- Fifteen new development test methods passed locally.
+- Nine existing regression test methods passed locally.
+- Expected outcome serialization defined.
+- Development tests remain separate from experimental input suites.
+- No main experimental results available.
+- Next task: TASK-014 - Boundary-Value Testing.

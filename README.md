@@ -167,3 +167,25 @@ engineering verification.
 Development smoke checks are available in
 tests/smoke_core.py. These checks are not part
 of the main experimental dataset.
+
+
+## Unit Testing and Reference Oracles
+
+Independent specification-derived reference
+implementations are available in:
+
+src/testquality_lab/oracles.py
+
+The development checks validate the benchmark
+contracts and reference outcome representation.
+
+The verification suite contains 15 contract
+and oracle test methods, together with nine
+previous smoke-test methods.
+
+See [Unit Testing and Oracles](docs/UNIT_TESTING_AND_ORACLES.md)
+for the design rationale, verification procedure,
+requirements traceability, and limitations.
+
+These development checks are not part of the
+main experimental dataset.
