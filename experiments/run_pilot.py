@@ -9,6 +9,8 @@ import csv
 import hashlib
 import json
 import platform
+import random
+import time
 import subprocess
 import sys
 from dataclasses import asdict
@@ -22,9 +24,9 @@ from testquality_lab.mutation_engine import generate_mutants, select_mutants
 from testquality_lab.mutation_runner import run_mutant, _validate_cases
 from testquality_lab.measurement import measure_suite
 
-MODULES = ('validator', 'pricing', 'intervals')
+MODULES = ('validator',)
 STRATEGIES = ('example', 'boundary', 'property')
-LIMITS = {'validator': 2, 'pricing': 2, 'intervals': 1}
+LIMITS = {'validator': 5}
 SEED, BUDGET, MUTANT_SEED, TIMEOUT = 991, 10, 4242, 5.0
 VERSIONS = {'hypothesis': '6.135.20', 'sortedcontainers': '2.4.0',
             'attrs': '26.1.0', 'coverage': '7.13.3'}
@@ -80,15 +82,29 @@ def freeze(sources: dict[str, str], prepare) -> tuple[list, list, dict]:
             row['provisional_main_pool'] = mutant in pool
             manifest.append(row)
         for strategy in STRATEGIES:
+            started = time.perf_counter_ns()
             cases = prepare(module, strategy, SEED, BUDGET)
+            preparation_ns = time.perf_counter_ns() - started
             if len(cases) != BUDGET:
                 raise RuntimeError('Pilot input count mismatch')
             _validate_cases(module, cases)
             suites.append({'suite_id': f'{module}-{strategy}-{SEED}-{BUDGET}',
                            'module': module, 'strategy': strategy, 'seed': SEED,
                            'budget': BUDGET, 'cases': cases,
+                           'input_preparation_ns': preparation_ns,
                            'unique_inputs': len({canonical(c['args']) for c in cases})})
     return suites, manifest, selected
+
+
+def execution_order(suites: list, selected: dict) -> tuple[list, list]:
+    """Randomize baseline and pair order reproducibly, independent of outcomes."""
+    ordered = sorted(suites, key=lambda suite: suite['suite_id'])
+    rng = random.Random(SEED)
+    rng.shuffle(ordered)
+    pairs = [(s, m) for s in sorted(suites, key=lambda suite: suite['suite_id'])
+             for m in sorted(selected[s['module']], key=lambda mutant: mutant.mutant_id)]
+    rng.shuffle(pairs)
+    return ordered, pairs
 
 
 def execute_pair(mutant, source: str, cases: list, runner=run_mutant) -> list[dict]:
@@ -139,8 +155,8 @@ def main() -> None:
     raw = {m: (bench / f'{m}.py').read_bytes() for m in MODULES}
     sources = {m: data.decode('utf-8-sig') for m, data in raw.items()}
     suites, manifest, selected = freeze(sources, prepare_suite)
-    order = [(s, m) for s in suites for m in selected[s['module']]]
-    if len(suites) != 9 or len(order) != 15:
+    baseline_order, order = execution_order(suites, selected)
+    if len(suites) != 3 or len(order) != 15:
         raise RuntimeError('Unexpected pilot design size')
     output.mkdir(parents=True, exist_ok=False)
     print(f'Pilot evidence directory: {output}', flush=True)
@@ -149,6 +165,8 @@ def main() -> None:
         'python': platform.python_version(), 'platform': platform.platform(),
         'dependencies': {p: version(p) for p in VERSIONS}, 'seed': SEED, 'budget': BUDGET,
         'mutation_seed': MUTANT_SEED, 'pilot_limits': LIMITS, 'timeout_seconds': TIMEOUT,
+        'execution_order_seed': SEED,
+        'baseline_order': [s['suite_id'] for s in baseline_order],
         'source_sha256': {m: sha(data) for m, data in raw.items()},
         'protocol_sha256': sha((ROOT/'docs/EXPERIMENTAL_PROTOCOL.md').read_bytes()),
         'execution_order': [{'suite_id': s['suite_id'], 'mutant_id': m.mutant_id} for s,m in order]})
@@ -158,12 +176,14 @@ def main() -> None:
     suites = json.loads((output/'frozen_suites.json').read_text(encoding='utf-8'))
     frozen = {s['suite_id']: s for s in suites}
     measurements = []
-    for s in suites:
+    for original in baseline_order:
+        s = frozen[original['suite_id']]
         result = measure_suite(s['module'], s['cases'])
         measurements.append({'suite_id': s['suite_id'], **result})
         print(f"Baseline {s['suite_id']}: PASSED", flush=True)
     write_json(output/'baseline_measurements.json', measurements)
     records = []
+    campaign_started = time.perf_counter_ns()
     with (output/'mutation_runs.jsonl').open('x', encoding='utf-8', newline='\n') as stream:
         for s, mutant in order:
             s = frozen[s['suite_id']]
@@ -174,6 +194,7 @@ def main() -> None:
             stream.write(canonical(row)+'\n')
             stream.flush()
             print(f"{len(records)}/15 {s['suite_id']} {mutant.mutant_id[:12]} {attempts[-1]['outcome']}", flush=True)
+    campaign_duration_ns = time.perf_counter_ns() - campaign_started
     rows = summarize(suites, records)
     with (output/'pilot_summary.csv').open('x', encoding='utf-8', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
@@ -183,6 +204,7 @@ def main() -> None:
     unresolved = sum(r['attempts'][-1]['outcome'] not in ('KILLED','SURVIVED') for r in records)
     write_json(output/'completion.json', {'phase': 'PILOT', 'completed_pairs': len(records),
         'baseline_suites': len(measurements), 'unresolved_pairs': unresolved,
+        'mutation_campaign_duration_ns': campaign_duration_ns,
         'main_experiment': False, 'status': 'REVIEW_REQUIRED',
         'file_sha256': {p.name: sha(p.read_bytes()) for p in sorted(output.iterdir()) if p.is_file()}})
     print(f'Pilot pairs: {len(records)}; unresolved: {unresolved}')
