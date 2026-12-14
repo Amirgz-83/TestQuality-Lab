@@ -5,7 +5,7 @@ Project: TestQuality Lab
 Start date: 2026-12-14
 Version: 0.1.0
 Current phase: Research Design
-Progress: 6/31 tasks (19.4%)
+Progress: 7/31 tasks (22.6%)
 
 ## Completed Phase
 
@@ -74,4 +74,8 @@ No research findings are available.
 - Four primary academic references documented.
 - Publication metadata and DOI references checked.
 - Full-text review remains a follow-up activity.
-- Next task: TASK-007 - Research Proposal.
+- TASK-007: Research proposal documented.
+
+- Preliminary experimental design: 81 baseline evaluations.
+- Final experimental scale remains subject to pilot testing.
+- Next task: TASK-008 - Research Questions.

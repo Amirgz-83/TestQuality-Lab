@@ -11,7 +11,7 @@
 ## Phase 1 - Research Design
 
 - [x] Literature review
-- [ ] Research proposal
+- [x] Research proposal
 - [ ] Research questions
 - [ ] Research hypotheses
 - [ ] Experimental protocol
