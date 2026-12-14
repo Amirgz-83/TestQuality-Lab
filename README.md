@@ -4,13 +4,13 @@
 
 Amirhossein Goudarzi · TQL-001 · Independent empirical software engineering research portfolio
 
-**Release version prepared:** `v1.0.0` · **Evidence milestone:** `v0.5.0`
+**Released:** [`v1.0.0`](https://github.com/Amirgz-83/TestQuality-Lab/releases/tag/v1.0.0) · **Evidence milestone:** `v0.5.0`
 
 ## Overview
 
 TestQuality Lab investigates whether structural code coverage adequately describes test effectiveness, and how example-based, boundary-value and property-based input selection compare under controlled input budgets. Three deterministic Python modules, specification-derived shared oracles and first-order AST mutation testing form a compact, auditable benchmark. This is independent research, not a peer-reviewed publication.
 
-The completed main campaign contains **81 suites, 65 distinct mutants and 1,755 suite-mutant pairs** (1,014 killed; 741 survived; zero unresolved). All 15 payload hashes matched. The separate pilot is excluded from the main dataset. At evidence milestone `v0.5.0`, 93 development and 9 regression tests passed; the supplied CI record includes 14 successful runs.
+The completed main campaign contains **81 suites, 65 distinct mutants and 1,755 suite-mutant pairs** (1,014 killed; 741 survived; zero unresolved). All 15 payload hashes matched. The separate pilot is excluded from the main dataset. At evidence milestone `v0.5.0`, 93 development and 9 regression tests passed; the supplied CI record includes 15 successful runs through release, and the final local verification passed all 102 test methods.
 
 ## Key results
 
@@ -42,7 +42,7 @@ The shared oracle isolates input-selection effects. Inputs and mutant identifier
 
 ## Reproduce the archived findings
 
-Use an authorized checkout of this private repository. Use Python 3.12.2 and the pinned dependencies. The release documentation includes the guide; the fixed `v0.5.0` tag remains the analysis baseline and predates the guide. After publication, the `v1.0.0` tag includes both the baseline evidence and the final documentation.
+Use an authorized checkout of this private repository. Use Python 3.12.2 and the pinned dependencies. The release documentation includes the guide; the fixed `v0.5.0` tag remains the analysis baseline and predates the guide. The published `v1.0.0` tag includes both the baseline evidence and the final documentation.
 
 ```powershell
 py -3.12 -m venv .venv
@@ -94,7 +94,7 @@ Google Drive complements the canonical Git repository with readable PDFs and man
 
 ## Roadmap and citation
 
-Phases 0–4 are complete; four of six final documentation tasks are complete at release preparation. The final v1.0.0 publication and documentation mirror verification are tracked separately in the project checklist and subsequent release audit. Follow [CHECKLIST.md](CHECKLIST.md) for authoritative task status. Cite the actual reviewed release using [CITATION.cff](CITATION.cff). Project profile: [Amirhossein Goudarzi](https://github.com/Amirgz-83).
+All six phases are complete (31/31 tasks). The release was published and its downloaded documentation snapshot verified; see [project closure audit](docs/PROJECT_CLOSURE.md). This administrative record is on main; the published tag remains unchanged. Follow [CHECKLIST.md](CHECKLIST.md) for authoritative task status. Cite the actual reviewed release using [CITATION.cff](CITATION.cff). Project profile: [Amirhossein Goudarzi](https://github.com/Amirgz-83).
 
 
 

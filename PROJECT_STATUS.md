@@ -4,9 +4,9 @@ Author: Amirhossein Goudarzi
 Project: TestQuality Lab
 Project ID: TQL-001
 Start date: 2026-12-14
-Version: 1.0.0 (release content prepared; publication pending at preparation)
-Current phase: Final Documentation
-Progress: 29/31 tasks (93.5%)
+Version: 1.0.0 (published 2026-12-14)
+Current phase: Closed — all six phases complete
+Progress: 31/31 tasks (100%)
 
 ## Completed phases
 
@@ -15,6 +15,7 @@ Progress: 29/31 tasks (93.5%)
 - Phase 2 - Implementation (6/6)
 - Phase 3 - Experiments (5/5)
 - Phase 4 - Analysis (4/4)
+- Phase 5 - Final Documentation (6/6)
 
 ## Experimental evidence
 
@@ -32,7 +33,7 @@ Progress: 29/31 tasks (93.5%)
 
 ## Completed analysis
 
-- 102 local test methods passed (93 development, 9 regression); CI runs #13 and #14 passed for the analysis and v0.5.0 milestone commits, respectively, as shown in the supplied run listings. Release-candidate CI remains pending at preparation.
+- 102 local test methods passed (93 development, 9 regression); CI runs #13 and #14 passed for the analysis and v0.5.0 milestone commits, respectively, as shown in the supplied run listings. Release commit CI run #15 succeeded (22 s); the final local run also passed all 102 test methods.
 - Analysis and six SVG figures regenerated from the recorded main dataset.
 - H1: median module-level branch-coverage Spearman rho = 0.676608 (three defined modules).
 - H2: 40/45 eligible comparisons met the 10 percentage-point threshold; 12/16 same-seed comparisons; 2/5 same-seed identical-element comparisons.
@@ -40,10 +41,10 @@ Progress: 29/31 tasks (93.5%)
 - All three original descriptive criteria were met; no significance or universal generalization claims are made.
 - [Statistical analysis](docs/STATISTICAL_ANALYSIS.md) and [Scientific figures and threats to validity](docs/SCIENTIFIC_VISUALIZATIONS.md).
 
-## Final documentation (4/6)
+## Final documentation (6/6)
 
 - Final academic [README](README.md), independent [research manuscript](docs/RESEARCH_REPORT.md), [reproduction guide](docs/REPRODUCTION_GUIDE.md), and [academic portfolio](docs/ACADEMIC_PORTFOLIO.md) prepared and reviewed for release.
-- Remaining at preparation: final tagged release, successful CI and downloadable documentation snapshot verification. The checklist records only completed tasks; the release audit will record external publication and synchronization after they occur.
+- Published [v1.0.0](https://github.com/Amirgz-83/TestQuality-Lab/releases/tag/v1.0.0) at `8a102b693a90db653828e43dd5b11202c65583ea`; verified the downloaded release documentation snapshot. See [closure audit](docs/PROJECT_CLOSURE.md).
 - Manuscript is an independent portfolio draft, not a published or peer-reviewed paper. The evidence baseline remains v0.5.0; no additional experimental observations are claimed.
 
 ## Academic identity and technical decisions
@@ -54,7 +55,7 @@ Progress: 29/31 tasks (93.5%)
 - Python-first automation (ADR-001); source code, raw evidence and report sources maintained in GitHub.
 - Google Drive stores readable academic PDF reports and versioned documentation snapshots. Uploads are manual; no live synchronization is claimed.
 - Latest main PDF upload observed in the supplied Drive listing; online PDF bytes not independently retrieved.
-- v0.4.0 documentation snapshot was uploaded and its downloaded-copy SHA256 matched. v0.5.0 snapshot was exported and its downloaded-copy SHA-256 matched `3f6fa6b904105998e838d23ddfb0f9bf64b452c398fd9215f40e80ce00926db4`. Final release snapshot verification remains pending at preparation.
+- v0.4.0 documentation snapshot was uploaded and its downloaded-copy SHA256 matched. v0.5.0 snapshot was exported and its downloaded-copy SHA-256 matched `3f6fa6b904105998e838d23ddfb0f9bf64b452c398fd9215f40e80ce00926db4`. The v1.0.0 release snapshot downloaded-copy SHA-256 matched `a0558211be891bd3f38411969e810654f93c071888c642bacd5b6aa023ab7f18`.
 - Google Cloud and Drive Desktop access previously failed. Full-text literature review and benchmark external validity remain limitations.
 
 ## Repository and academic reports

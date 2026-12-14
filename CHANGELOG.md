@@ -1,6 +1,12 @@
 # Changelog
 
-## [1.0.0] — Release preparation
+## Administrative closure — 2026-12-14
+
+- Recorded publication of v1.0.0 at `8a102b6`, successful CI run #15, and verified release documentation archive.
+- Closed the remaining two tasks (31/31); no research code, data or published tag changed.
+- See [project closure audit](docs/PROJECT_CLOSURE.md).
+
+## [1.0.0] — Release preparation (historical record)
 
 - Prepared final academic README, independent research manuscript, reproduction guide and academic portfolio with presentation references.
 - Preserved the original v0.5.0 scientific evidence, protocol, hypotheses, data and analysis.

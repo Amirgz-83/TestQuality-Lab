@@ -45,6 +45,6 @@
 - [x] Final README
 - [x] Research report
 - [x] Reproduction guide
-- [ ] Documentation synchronization
-- [ ] Release v1.0.0
+- [x] Documentation synchronization
+- [x] Release v1.0.0
 - [x] Academic portfolio preparation
