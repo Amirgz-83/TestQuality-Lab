@@ -216,3 +216,30 @@ requirements traceability, and research limitations.
 
 These verification checks do not constitute
 main experimental mutation testing results.
+
+
+## Property-Based Input Generation
+
+The third research input-selection strategy uses
+Hypothesis with fixed dependency versions and
+documented seed-based generation.
+
+Implementation:
+
+src/testquality_lab/property_inputs.py
+
+The complete planned input matrix contains
+81 suite conditions across three benchmark
+modules, three strategies, three input budgets,
+and three seed blocks.
+
+The development verification suite now contains
+42 test methods.
+
+See [Property-Based Testing](docs/PROPERTY_BASED_TESTING.md)
+for generation rules, reproducibility controls,
+verification procedures, and methodological
+limitations.
+
+Input preparation and development verification
+are not main experimental mutation results.

@@ -6,7 +6,7 @@ Project ID: TQL-001
 Start date: 2026-12-14
 Version: 0.2.0
 Current phase: Implementation
-Progress: 14/31 tasks (45.2%)
+Progress: 15/31 tasks (48.4%)
 
 ## Completed Phases
 
@@ -135,6 +135,16 @@ No empirical findings have been established.
 - Ten new development test methods passed locally.
 - All 34 development and regression test methods passed.
 - 54 catalog-based suite conditions prepared for future evaluation.
-- Property-based input generation remains pending.
+- Property-based input generation implemented and verified.
 - No main experimental results available.
-- Next task: TASK-015 - Property-Based Testing.
+- TASK-015: Property-based input generation implemented.
+
+- Hypothesis 6.135.20 configured.
+- Research dependency versions pinned.
+- Eight additional development test methods passed locally.
+- All 42 development and regression test methods passed.
+- Three input-selection strategies verified.
+- All 81 planned input suite conditions verified.
+- Equal and nested input budgets confirmed.
+- Main mutation experiments remain pending.
+- Next task: TASK-016 - Continuous Integration.

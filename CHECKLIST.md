@@ -22,7 +22,7 @@
 - [x] Core modules
 - [x] Unit tests
 - [x] Boundary tests
-- [ ] Property-based tests
+- [x] Property-based tests
 - [ ] Continuous integration
 
 ## Phase 3 - Experiments
