@@ -1,11 +1,13 @@
 ﻿# Project Status
 
+Author: Amirhossein Goudarzi
+
 Project ID: TQL-001
 Project: TestQuality Lab
 Start date: 2026-12-14
 Version: 0.1.0
 Current phase: Research Design
-Progress: 9/31 tasks (29.0%)
+Progress: 10/31 tasks (32.3%)
 
 ## Completed Phase
 
@@ -87,4 +89,23 @@ No research findings are available.
 - Three directional research hypotheses defined.
 - Practical evaluation thresholds documented.
 - Descriptive interpretation rules established.
-- Next task: TASK-010 - Experimental Protocol.
+- TASK-010: Pre-pilot experimental protocol documented.
+
+## Academic Identity
+
+- Project author: Amirhossein Goudarzi
+- Research field: Empirical Software Engineering
+- Academic citation metadata: CITATION.cff
+- Documentation language: English
+
+## Experimental Design Decisions
+
+- A lightweight AST-based mutation engine is proposed.
+- The main design targets 81 test suite evaluations.
+- A maximum of 30 eligible mutants per module is proposed.
+- Main experimental seeds and input budgets are documented.
+- Primary comparisons use shared specification-based oracles.
+- Experimental data schemas have been defined.
+- Implementation and pilot validation remain pending.
+- Research design documentation is complete.
+- Phase transition and version 0.2.0 finalization are pending.

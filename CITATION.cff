@@ -1,0 +1,19 @@
+﻿cff-version: 1.2.0
+message: "If you use this research artifact, please cite it using the following metadata."
+title: "TestQuality Lab: An Empirical Evaluation of Software Test Quality Using Code Coverage and Mutation Testing"
+type: software
+authors:
+  - given-names: Amirhossein
+    family-names: Goudarzi
+version: "0.1.0"
+date-released: 2026-12-14
+repository-code: "https://github.com/Amirgz-83/TestQuality-Lab"
+abstract: "A small-scale empirical software engineering project examining structural code coverage, mutation detection effectiveness, and testing strategies in Python."
+keywords:
+  - software engineering
+  - empirical software engineering
+  - mutation testing
+  - code coverage
+  - property-based testing
+  - software quality
+  - reproducible research

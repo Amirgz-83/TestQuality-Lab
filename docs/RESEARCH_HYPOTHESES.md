@@ -1,5 +1,7 @@
 ﻿# Research Hypotheses
 
+Author: Amirhossein Goudarzi
+
 ## Project Information
 
 - Project: TestQuality Lab

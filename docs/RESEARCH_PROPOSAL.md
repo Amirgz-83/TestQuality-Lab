@@ -1,5 +1,7 @@
 ﻿# Research Proposal
 
+Author: Amirhossein Goudarzi
+
 ## Project Information
 
 - Project: TestQuality Lab

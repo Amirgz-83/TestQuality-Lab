@@ -1,5 +1,7 @@
 ﻿# TestQuality Lab
 
+Author: Amirhossein Goudarzi
+
 ## Overview
 
 TestQuality Lab is a small-scale empirical software

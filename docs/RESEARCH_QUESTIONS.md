@@ -1,5 +1,7 @@
 ﻿# Research Questions
 
+Author: Amirhossein Goudarzi
+
 ## Project Information
 
 - Project: TestQuality Lab

@@ -14,7 +14,7 @@
 - [x] Research proposal
 - [x] Research questions
 - [x] Research hypotheses
-- [ ] Experimental protocol
+- [x] Experimental protocol
 
 ## Phase 2 - Implementation
 
