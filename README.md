@@ -189,3 +189,30 @@ requirements traceability, and limitations.
 
 These development checks are not part of the
 main experimental dataset.
+
+
+## Boundary-Value Testing and Input Catalogs
+
+The conventional example-based and boundary-focused
+input selection strategies are implemented in:
+
+src/testquality_lab/inputs.py
+
+The six catalogs contain 408 entries in total.
+
+Seed-based input preparation supports nested
+budgets of 10, 25, and 50 cases.
+
+A shared specification-derived oracle is used
+to determine expected outcomes.
+
+The development verification suite contains
+34 test methods, including ten new boundary
+and input preparation checks.
+
+See [Boundary-Value Testing](docs/BOUNDARY_VALUE_TESTING.md)
+for the methodological rationale, catalog definitions,
+requirements traceability, and research limitations.
+
+These verification checks do not constitute
+main experimental mutation testing results.

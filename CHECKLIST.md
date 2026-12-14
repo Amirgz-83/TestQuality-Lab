@@ -21,7 +21,7 @@
 - [x] Software architecture
 - [x] Core modules
 - [x] Unit tests
-- [ ] Boundary tests
+- [x] Boundary tests
 - [ ] Property-based tests
 - [ ] Continuous integration
 

@@ -6,7 +6,7 @@ Project ID: TQL-001
 Start date: 2026-12-14
 Version: 0.2.0
 Current phase: Implementation
-Progress: 13/31 tasks (41.9%)
+Progress: 14/31 tasks (45.2%)
 
 ## Completed Phases
 
@@ -123,4 +123,18 @@ No empirical findings have been established.
 - Expected outcome serialization defined.
 - Development tests remain separate from experimental input suites.
 - No main experimental results available.
-- Next task: TASK-014 - Boundary-Value Testing.
+- TASK-014: Boundary-value testing and input catalogs implemented.
+
+- Six predefined input catalogs implemented.
+- 194 conventional example catalog entries.
+- 214 boundary-focused catalog entries.
+- 408 total entries across the six catalogs.
+- 54 hand-specified boundary fixtures verified.
+- Deterministic seed-based input selection implemented.
+- Nested input budgets of 10, 25, and 50 verified.
+- Ten new development test methods passed locally.
+- All 34 development and regression test methods passed.
+- 54 catalog-based suite conditions prepared for future evaluation.
+- Property-based input generation remains pending.
+- No main experimental results available.
+- Next task: TASK-015 - Property-Based Testing.
