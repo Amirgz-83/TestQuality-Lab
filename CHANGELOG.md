@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.0] — Release preparation
+
+- Prepared final academic README, independent research manuscript, reproduction guide and academic portfolio with presentation references.
+- Preserved the original v0.5.0 scientific evidence, protocol, hypotheses, data and analysis.
+- Recorded four completed final-documentation tasks; external release and final mirror verification are recorded separately after completion.
+- Findings remain descriptive. The artifact is an independent research portfolio; no peer-reviewed publication or statistical significance is claimed. Contributions and review must be represented accurately.
+
 ## [0.5.0] — 2026-12-14
 
 - Reproduced descriptive statistics and predefined H1–H3 evaluations from the archived main dataset.

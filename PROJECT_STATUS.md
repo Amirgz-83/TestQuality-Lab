@@ -4,9 +4,9 @@ Author: Amirhossein Goudarzi
 Project: TestQuality Lab
 Project ID: TQL-001
 Start date: 2026-12-14
-Version: 0.5.0
+Version: 1.0.0 (release content prepared; publication pending at preparation)
 Current phase: Final Documentation
-Progress: 25/31 tasks (80.6%)
+Progress: 29/31 tasks (93.5%)
 
 ## Completed phases
 
@@ -32,7 +32,7 @@ Progress: 25/31 tasks (80.6%)
 
 ## Completed analysis
 
-- 102 local test methods passed (93 development, 9 regression); CI run #13 passed for the analysis commit, as shown in the supplied run listing. Final milestone CI remains pending.
+- 102 local test methods passed (93 development, 9 regression); CI runs #13 and #14 passed for the analysis and v0.5.0 milestone commits, respectively, as shown in the supplied run listings. Release-candidate CI remains pending at preparation.
 - Analysis and six SVG figures regenerated from the recorded main dataset.
 - H1: median module-level branch-coverage Spearman rho = 0.676608 (three defined modules).
 - H2: 40/45 eligible comparisons met the 10 percentage-point threshold; 12/16 same-seed comparisons; 2/5 same-seed identical-element comparisons.
@@ -40,9 +40,11 @@ Progress: 25/31 tasks (80.6%)
 - All three original descriptive criteria were met; no significance or universal generalization claims are made.
 - [Statistical analysis](docs/STATISTICAL_ANALYSIS.md) and [Scientific figures and threats to validity](docs/SCIENTIFIC_VISUALIZATIONS.md).
 
-## Final documentation (pending)
+## Final documentation (4/6)
 
-Final README, research report, reproduction guide, documentation synchronization, release v1.0.0, and academic portfolio preparation.
+- Final academic [README](README.md), independent [research manuscript](docs/RESEARCH_REPORT.md), [reproduction guide](docs/REPRODUCTION_GUIDE.md), and [academic portfolio](docs/ACADEMIC_PORTFOLIO.md) prepared and reviewed for release.
+- Remaining at preparation: final tagged release, successful CI and downloadable documentation snapshot verification. The checklist records only completed tasks; the release audit will record external publication and synchronization after they occur.
+- Manuscript is an independent portfolio draft, not a published or peer-reviewed paper. The evidence baseline remains v0.5.0; no additional experimental observations are claimed.
 
 ## Academic identity and technical decisions
 
@@ -52,7 +54,7 @@ Final README, research report, reproduction guide, documentation synchronization
 - Python-first automation (ADR-001); source code, raw evidence and report sources maintained in GitHub.
 - Google Drive stores readable academic PDF reports and versioned documentation snapshots. Uploads are manual; no live synchronization is claimed.
 - Latest main PDF upload observed in the supplied Drive listing; online PDF bytes not independently retrieved.
-- v0.4.0 documentation snapshot was uploaded and its downloaded-copy SHA256 matched. v0.5.0 snapshot and downloaded-copy verification remain pending.
+- v0.4.0 documentation snapshot was uploaded and its downloaded-copy SHA256 matched. v0.5.0 snapshot was exported and its downloaded-copy SHA-256 matched `3f6fa6b904105998e838d23ddfb0f9bf64b452c398fd9215f40e80ce00926db4`. Final release snapshot verification remains pending at preparation.
 - Google Cloud and Drive Desktop access previously failed. Full-text literature review and benchmark external validity remain limitations.
 
 ## Repository and academic reports
@@ -65,5 +67,11 @@ Final README, research report, reproduction guide, documentation synchronization
 
 - [Statistical analysis PDF](https://drive.google.com/file/d/1R12pICFRccrF1wUxVMsNpYFQzem6L50N/view) (upload observed; online bytes not independently retrieved).
 - Expected PDF SHA256: `c05f74ee5485f6624efbe3db569e227715d573d4a4de96d7e4ddcc82dc8d9bf4`.
+
+- [Research manuscript PDF](https://drive.google.com/file/d/1uM0rySOSHQpmvV0D3MWav8p2BEGqA7gZ/view)
+- [Presentation PDF](https://drive.google.com/file/d/1gsR4oc5_0FGp6DGcJ6eZUG-eMHDeKBRn/view)
+- [Editable presentation](https://drive.google.com/file/d/1Dcz729oEnseIMbHdVSI1u4uAZRAaD_fk/view)
+
+The three academic links were supplied by the project owner; online bytes were not independently retrieved.
 
 Older status records remain available in Git history.
