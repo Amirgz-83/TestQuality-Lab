@@ -1,5 +1,17 @@
 # Changelog
 
+## [0.4.0] - 2026-12-14
+
+### Research milestone
+
+- Completed and archived pilot and main experimental campaigns.
+- Validated 81 suites, 65 mutants, 1,755 suite-mutant pairs and 15 main payload checksums.
+- Recorded 1,014 killed and 741 survived outcomes with no unresolved pairs.
+- Archived raw data and linked academic PDF reports; added a permanent main evidence validator.
+- Reconciled the official checklist to 21/31 and opened the analysis phase.
+- Preserved the original protocol, hypotheses, source revisions and prior tags.
+- Statistical analysis and the v0.4.0 Drive snapshot verification remain pending at milestone preparation.
+
 ## [0.3.0] - 2026-12-14
 
 ### Added

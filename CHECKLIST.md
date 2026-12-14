@@ -27,11 +27,11 @@
 
 ## Phase 3 - Experiments
 
-- [ ] Code coverage measurement
-- [ ] Mutation testing
-- [ ] Controlled experiments
-- [ ] Raw data collection
-- [ ] Results validation
+- [x] Code coverage measurement
+- [x] Mutation testing
+- [x] Controlled experiments
+- [x] Raw data collection
+- [x] Results validation
 
 ## Phase 4 - Analysis
 

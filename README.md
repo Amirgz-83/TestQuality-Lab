@@ -1,5 +1,14 @@
 # TestQuality Lab
 
+## Current milestone: v0.4.0 — Experimental evaluation complete
+
+**Project author:** Amirhossein Goudarzi  
+**Research ID:** TQL-001  
+**Current phase:** Statistical Analysis  
+**Checklist:** 21/31 tasks (67.7%). This milestone supersedes earlier progress statements below.
+
+The validated main experiment (source revision `19e807a`, evidence commit `91ef390`) contains 81 suites, 65 mutants, and 1,755 suite-mutant pairs (1,014 killed; 741 survived; zero unresolved). All 15 payload hashes matched. The pilot remains separate from main results. See [main evidence](data/main/main-001/), [results and validation](docs/MAIN_EXPERIMENT_RESULTS.md), and the [academic PDF](https://drive.google.com/file/d/1kwd9lQMyNco67kaCywty7BmH7BxBGHKU/view). Hypothesis evaluation, full statistical analysis, and final academic documentation remain to be registered. This is an independent research project, not a peer-reviewed publication.
+
 **An Empirical Evaluation of Software Test Quality
 Using Code Coverage and Mutation Testing**
 
