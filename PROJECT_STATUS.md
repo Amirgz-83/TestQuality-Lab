@@ -206,3 +206,13 @@ Next activity: Mutation execution and validation.
 - Google Drive uploads remain manual; snapshot integrity is verified by comparing the downloaded file.
 - Migration does not change the main research checklist (16/31).
 - Mutation candidate generation completed; isolated execution and classification remain pending.
+
+### TASK-017 - Mutation execution runner (engineering verification)
+
+- Bounded subprocess runner and structured outcome classification implemented.
+- Twelve additional development tests passed locally after installation.
+- Known detected and undetected boundary mutation fixtures verified.
+- Original benchmark integrity verified.
+- Research checklist remains 16/31 pending campaign infrastructure and confirmation of the original checklist entry.
+- Coverage, runtime measurement, pilot and main experiments remain pending.
+- Next activity: coverage and measurement infrastructure.

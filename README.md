@@ -320,3 +320,11 @@ python scripts/export_docs.py
 The exporter checks the committed revision against the remote main branch and produces a versioned ZIP and SHA-256 sidecar. Upload both files manually to the [Google Drive Repository Mirror](https://drive.google.com/drive/folders/16ZytHp3xCz57KZtm0RHYiDbnmTTQbOwp), then compare the downloaded copy using `python scripts/export_docs.py --verify-copy LOCAL_ZIP DOWNLOADED_ZIP` (replace the placeholders with actual paths).
 
 See [ADR-001](docs/adr/ADR-001-PYTHON-AUTOMATION.md) for the design decision and limitations. Earlier release tags retain the legacy automation. Live Drive synchronization is not provided.
+
+## Isolated mutation execution
+
+The mutation runner executes frozen suites in separate bounded Python processes and classifies completed behavior against shared reference oracles. See [Mutation Execution](docs/MUTATION_EXECUTION.md) for the protocol, limitations and verification commands.
+
+    python scripts/verify_mutation_runner.py
+
+Engineering fixtures are not pilot or main experimental results. Coverage, timing and campaign orchestration remain pending.
