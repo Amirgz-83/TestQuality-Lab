@@ -1,0 +1,365 @@
+[
+  {
+    "budget": 10,
+    "cases": [
+      {
+        "args": [
+          48,
+          "Alice_7",
+          "demo2026"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          35,
+          "User42",
+          "demo2026"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          48,
+          "Bobcat",
+          "sample123"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          12,
+          "DemoUser",
+          "lettersOnly"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          35,
+          "Alice_7",
+          "sample123"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          24,
+          "Alice_7",
+          "sample123"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          24,
+          "User42",
+          "sample123"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          24,
+          "User42",
+          "demo2026"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          57,
+          "User42",
+          "Example9!"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          48,
+          "User42",
+          "demo2026"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      }
+    ],
+    "input_preparation_ns": 466200,
+    "module": "validator",
+    "seed": 991,
+    "strategy": "example",
+    "suite_id": "validator-example-991-10",
+    "unique_inputs": 10
+  },
+  {
+    "budget": 10,
+    "cases": [
+      {
+        "args": [
+          30,
+          "abc",
+          "a1234567"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          19,
+          "DemoUser",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          30,
+          "9ab",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          30,
+          "A\u00e9b",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          18,
+          "abc",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          30,
+          "A_b",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          66,
+          "abc",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          64,
+          "abc",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          17,
+          "abc",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          30,
+          "Zab",
+          "pass1234"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      }
+    ],
+    "input_preparation_ns": 258300,
+    "module": "validator",
+    "seed": 991,
+    "strategy": "boundary",
+    "suite_id": "validator-boundary-991-10",
+    "unique_inputs": 10
+  },
+  {
+    "budget": 10,
+    "cases": [
+      {
+        "args": [
+          18,
+          "a00",
+          "a0000000"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          0,
+          "a00",
+          "a0000000"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          27,
+          "",
+          "M9|NZNixB%-h"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": false
+        }
+      },
+      {
+        "args": [
+          33,
+          "a00",
+          "a0000000"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          33,
+          "MeG",
+          "X7#NIDo2we@]P"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          51,
+          "a00",
+          "a0000000"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          51,
+          "x_sxECKwo8zgN",
+          "q4,X8e.>9~|<JbIIT"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          24,
+          "pNone",
+          "T9]^nf^H9!A6~\"u"
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      },
+      {
+        "args": [
+          false,
+          "YBtS3NMkhgOl",
+          "Z94:Q]l,K"
+        ],
+        "expected": {
+          "kind": "exception",
+          "type": "TypeError"
+        }
+      },
+      {
+        "args": [
+          40,
+          "iJtydMCELt",
+          "k2~d#n_7V>G1h{ZRoj\""
+        ],
+        "expected": {
+          "kind": "return",
+          "value": true
+        }
+      }
+    ],
+    "input_preparation_ns": 173406000,
+    "module": "validator",
+    "seed": 991,
+    "strategy": "property",
+    "suite_id": "validator-property-991-10",
+    "unique_inputs": 10
+  }
+]

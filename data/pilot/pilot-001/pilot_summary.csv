@@ -1,0 +1,4 @@
+suite_id,module,common_evaluable,common_killed,common_survived,pilot_score,killed,survived,timeout,error,invalid
+validator-example-991-10,validator,5,0,5,0.0,0,5,0,0,0
+validator-boundary-991-10,validator,5,1,4,20.0,1,4,0,0,0
+validator-property-991-10,validator,5,2,3,40.0,2,3,0,0,0

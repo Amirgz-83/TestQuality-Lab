@@ -1,0 +1,963 @@
+[
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:15",
+    "module": "validator",
+    "mutant_fingerprint": "dd81be00fc092a44dc062abea8f2837d9ab21a2d30c54ee093a3f0fe64308942",
+    "mutant_id": "116a7e4b5de1bb4c25b1b12e7f624eaf6ce7121fed728d510140f40d95d594cb",
+    "operator": "boundary",
+    "original_expression": "LtE()",
+    "pilot_selected": true,
+    "provisional_main_pool": true,
+    "replacement_expression": "Lt()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 < ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:25",
+    "module": "validator",
+    "mutant_fingerprint": "27e287011bbf2baec58a24c2537dc4dac64825e3de7311ef0f0dc533d752f9b1",
+    "mutant_id": "13c6f5450cf73dbcaa9eb439e02a56085bbf106656786393b0ad118a517d2ffc",
+    "operator": "constant",
+    "original_expression": "Constant(value=65)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=66)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 66:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:13",
+    "module": "validator",
+    "mutant_fingerprint": "c1a3125e94ae96656fed097d7b7c385a5540086c2a98ac88603e251d804b0963",
+    "mutant_id": "15552ffd5402553ed444594c5d339111ccbeb0ce4639625bce40fdbe8466f1ac",
+    "operator": "constant",
+    "original_expression": "Constant(value=18)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=19)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 19 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:19",
+    "module": "validator",
+    "mutant_fingerprint": "45b02fc215752298af69bc08dd58872b40ab1c22998599f695adca46aceb8e3b",
+    "mutant_id": "1c3638086449fb3eef31afa7a6cb188df53624fd4cd93fa8c1f22baf3d311166",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "GtE()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age >= 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:7",
+    "module": "validator",
+    "mutant_fingerprint": "2398e306431409190abbe8908eec386d58deb65d7ba48346b3bd3cb6b0e35f12",
+    "mutant_id": "1c6a5e29e1a6b7283a91f81d3a2f9bd6fafd470e540b673893026b6325fa9708",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "pilot_selected": true,
+    "provisional_main_pool": true,
+    "replacement_expression": "LtE()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age <= 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:7",
+    "module": "validator",
+    "mutant_fingerprint": "635e0588d570a5fcc9b3ff9fd5c50a2c2290c09a5194c4babb54c18f04cbe0ec",
+    "mutant_id": "1d8fb3255cc67079f7444aa4777e4ef7db70b7b800929001eaa52b3b942bd948",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "LtE()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) <= 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:7",
+    "module": "validator",
+    "mutant_fingerprint": "35e7f30abafc1ff95baf273a1bbeaca3df1c2cdcb9cb02e2cd1aeee70afe2759",
+    "mutant_id": "2dfb51c09348d5df01c3b1aeccc426b4cddaf920b9e93216f8f974ec57f9457a",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "And()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 and age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:23",
+    "module": "validator",
+    "mutant_fingerprint": "d8b60a5beab09492fdf50877f2f33eb15b6c7100a023e853c4d2747f4ede6f11",
+    "mutant_id": "3b73a6660162beeaf8511a28aee1992ede36130739309c792eeda077615587c3",
+    "operator": "constant",
+    "original_expression": "Constant(value=8)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=9)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 9 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:28",
+    "module": "validator",
+    "mutant_fingerprint": "bdf6a90f1f4b898a5faf6f5c83891b3cc681d04e88871d95c74fdf52640008e6",
+    "mutant_id": "48ca6daa93a962db37a011a3ca267bf389be497094e9b7a4468830b200754b8e",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "GtE()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) >= 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:28",
+    "module": "validator",
+    "mutant_fingerprint": "9e812e97b6b07867a3bb51e2ddbf49d80a9f137099ad9bb03915569ac7a83eae",
+    "mutant_id": "4cef966e3e74a5da03f5c51a646101175e778d1cc3237d42481cc9d641286e37",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "GtE()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) >= 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:7",
+    "module": "validator",
+    "mutant_fingerprint": "d16e653799f7b9bb8f9c8d41ca36f500213fb8c62f39ffa8a551775f8420be21",
+    "mutant_id": "53966591ea7fd662e879c65fb912f0733ae68c28ddc4417e91e11817f24405fe",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "And()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 and len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:44",
+    "module": "validator",
+    "mutant_fingerprint": "da1532576edc31e12d5cf34afc3adb65cd806a7b8ecf6a318e21ddaeaf85d3ff",
+    "mutant_id": "6636999d8a2c1556de6044e714547626b7e89a83719d5ba33a5ce65769c6f414",
+    "operator": "constant",
+    "original_expression": "Constant(value=32)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=33)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 33:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "comparators",
+        1
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:34",
+    "module": "validator",
+    "mutant_fingerprint": "9de819ade85f798c41b94273354d1d920ee2e9d6c5b992798a346794d95ca9e4",
+    "mutant_id": "6680b12ac83ac52998b4f53d0ad8bdcc9687eb60061f1402feb36a451b63cd54",
+    "operator": "constant",
+    "original_expression": "Constant(value=126)",
+    "pilot_selected": true,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=127)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 127 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "27:8",
+    "module": "validator",
+    "mutant_fingerprint": "0db9fbe8bb46c85d274b4452afadaf2d43b68aa67a48945fb8d232af65d5c5bf",
+    "mutant_id": "7332cf7cab5154e1fd46d881a5f5ba774c55e721040f4d1095d6d4228905013b",
+    "operator": "boolean",
+    "original_expression": "And()",
+    "pilot_selected": true,
+    "provisional_main_pool": true,
+    "replacement_expression": "Or()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) or any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:7",
+    "module": "validator",
+    "mutant_fingerprint": "65e34a9e601685dcca33292c51e6642d400e1f44fe27f8cd0bd5997a787f6f36",
+    "mutant_id": "74ae41fd3b068ceb3968e0394faaa0436306c41d22c8f668ddb083b8df1bcbfc",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "LtE()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) <= 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "ops",
+        1
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:15",
+    "module": "validator",
+    "mutant_fingerprint": "289aeedac02ce80845cab3cf849d4a2613fc26422782f2213e8a5bcc6b50b698",
+    "mutant_id": "7bbea923de5ed3d82de88e810495192de1016fea3c1a34dce58d1b8cc2fad907",
+    "operator": "boundary",
+    "original_expression": "LtE()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Lt()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) < 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "10:7",
+    "module": "validator",
+    "mutant_fingerprint": "99a4a896f872e4f4d9ec82d186fbfe527e47c03f1afe0aa7ecdc2904dc5dd942",
+    "mutant_id": "817d6e86849eb051521e360a2058026483973cdcb56999761a43eb6a90bb0986",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "And()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) and (not isinstance(password, str)):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "slice",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "17:16",
+    "module": "validator",
+    "mutant_fingerprint": "ac700fa439194b3952662f33eda491882ed7c80bc0fcf90ef235405a29ba9b02",
+    "mutant_id": "8aa9bf23607473905c5e85869cd25e5c9a6ede93eb39ac3d145abdbb0ddab19c",
+    "operator": "constant",
+    "original_expression": "Constant(value=0)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=1)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[1] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "left",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:15",
+    "module": "validator",
+    "mutant_fingerprint": "36984a186474ea542bf90fde383cb1d188fddfe87f48e1b4a2c8d92036bc6a59",
+    "mutant_id": "8e93a0851884c5e441a5dedb48d0a0df1ab4fb07e9f5c179e2cd6f4f2238c7b6",
+    "operator": "constant",
+    "original_expression": "Constant(value=32)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=33)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((33 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        1
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "8:7",
+    "module": "validator",
+    "mutant_fingerprint": "d8221f2ab79e3a857eeeb7774fcb9351ccc4fdd652136ec6a8f259a686bf7efb",
+    "mutant_id": "a8a7baad33b92e9c101e404aab80b5ca35ec26ccedf772c464eeaf402cab5b00",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "pilot_selected": true,
+    "provisional_main_pool": true,
+    "replacement_expression": "And()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) and isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:7",
+    "module": "validator",
+    "mutant_fingerprint": "b83f9a54c4c5c313fc252016d65f028a0ca99afe0bddf16f3343b99efa794090",
+    "mutant_id": "b2e422284167c861cb786fa985c0a665ecd6d4bf610df7b36d22b6b51eca38fe",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "And()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 and len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:23",
+    "module": "validator",
+    "mutant_fingerprint": "6a74acc0c6e1f8fb3bb734bb03e851aa88afa34768cb0cd51ff108b6bf59fec0",
+    "mutant_id": "cb069008c3e4527b5bdf6172f86365394c7380db824dd5aa24eb885ada6ed80c",
+    "operator": "constant",
+    "original_expression": "Constant(value=3)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=4)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 4 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "comparators",
+        0
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "19:23",
+    "module": "validator",
+    "mutant_fingerprint": "89f9de83955aeda58cf6f69dfdfea2aad959f78e7707045775fcd25fd71f07d9",
+    "mutant_id": "cc8fe1d2bc0bf9043437b80c1b3ca88701d71bce81da21cc9a1d554adbdffacc",
+    "operator": "arithmetic",
+    "original_expression": "Add()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Sub()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters - digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:44",
+    "module": "validator",
+    "mutant_fingerprint": "1050018e0a0f8279d754dd034902aac8c5895e83e2a5962f58afb482206c1e5a",
+    "mutant_id": "e682a2aedf8ef8fbf02e082a06a9edd4d8a9aa9e696d21e0304ebcae9d226709",
+    "operator": "constant",
+    "original_expression": "Constant(value=16)",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Constant(value=17)",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 17:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "comparators",
+        0
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "19:23",
+    "module": "validator",
+    "mutant_fingerprint": "ba3bea115b510ce8c78a8b62ea2a70597f4bf2410ff4db9162d75ba5fd51508c",
+    "mutant_id": "e9cc12cb9cb2ddde761f08de2335eb8c8292e7e538133d7c9f33f4aa75799658",
+    "operator": "arithmetic",
+    "original_expression": "Add()",
+    "pilot_selected": false,
+    "provisional_main_pool": true,
+    "replacement_expression": "Sub()",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits - '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  }
+]

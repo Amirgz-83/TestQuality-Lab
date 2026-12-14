@@ -1,0 +1,17 @@
+{
+  "baseline_suites": 3,
+  "completed_pairs": 15,
+  "file_sha256": {
+    "baseline_measurements.json": "69768a12d25da1e142c1a9cbf63248b96c465fe95a1e03f8509ffb620a0d7220",
+    "config.json": "9b9e1781e075980e8c5a9a3bc335d5a4e50613198ac4845133dc5436b9d48888",
+    "frozen_suites.json": "8c80bd4ddf1fca26b7b02be66c56d1a79ef27ca9c4315634d0dac598f641a726",
+    "mutant_manifest.json": "38253fc8484ba60a3fb4aa443be1101b79afb25b3effa8fd5b6415cdfe7a49fa",
+    "mutation_runs.jsonl": "3ebbe42b02513da4315a8a9ec450c8e495f9239896d34ad520fbf5dabb761d2b",
+    "pilot_summary.csv": "afda40f56642b2588ea993f7951701bc57f4bc826afb9f4f50d17dd5ea4b0a6a"
+  },
+  "main_experiment": false,
+  "mutation_campaign_duration_ns": 790577800,
+  "phase": "PILOT",
+  "status": "REVIEW_REQUIRED",
+  "unresolved_pairs": 0
+}

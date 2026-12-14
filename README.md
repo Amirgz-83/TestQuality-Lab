@@ -332,3 +332,18 @@ Engineering fixtures are not pilot or main experimental results. Coverage, timin
 ## Baseline measurement
 
 See [Baseline Measurement](docs/BASELINE_MEASUREMENT.md) for separate statement coverage, branch coverage and uninstrumented suite timing. Engineering verification: `python scripts/verify_measurement.py`. Main data collection remains pending.
+
+
+## Pilot Study — pilot-001
+
+A protocol-aligned feasibility pilot completed all 15 suite-mutant pairs
+with no unresolved outcomes. These observations are not main-study findings.
+
+- [Pilot Study Report (Markdown)](docs/PILOT_STUDY_REPORT.md)
+- [Pilot Study Report (PDF on Google Drive)](https://drive.google.com/file/d/1Y8VrenFgkJuEbo1ooo_MLR9Gcpx77r9b/view)
+- [Raw pilot evidence](data/pilot/pilot-001/)
+- [Experiment source revision](https://github.com/Amirgz-83/TestQuality-Lab/tree/04b75c353ec42845d8f542cab0201a95148958f3)
+
+PDF SHA256: `d066baace9be2e8a8f740e407ce7f17c9e397ff1dede1f42d7a60a24912f5a75`
+
+The PDF requires authorized Drive access.

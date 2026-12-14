@@ -226,3 +226,16 @@ Next activity: Mutation execution and validation.
 - Pilot and main campaign orchestration remain pending.
 - Main experimental data not collected.
 - Next activity: campaign preparation and pilot evaluation.
+
+
+## Pilot Study — pilot-001
+
+- Evidence revision: 04b75c353ec42845d8f542cab0201a95148958f3.
+- All 15 suite-mutant pairs completed; no unresolved outcomes.
+- Three baseline suites passed; six payload hashes verified.
+- Behavioral replay reproduced all 150 mutant calls.
+- Pilot results accepted as feasibility evidence, not main findings.
+- Raw pilot evidence: data/pilot/pilot-001/.
+- Report: docs/PILOT_STUDY_REPORT.md.
+- Main campaign controller and protocol validation remain pending.
+- Official checklist count unchanged pending checklist reconciliation.
