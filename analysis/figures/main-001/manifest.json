@@ -1,0 +1,12 @@
+{
+  "source_commit": "19e807acc8c589b916be9532873654184cb0beb1",
+  "completion_sha256": "55905c6d110a60e132c47976375017b194e0472786163b77fdd175935d88b6f4",
+  "files": {
+    "01_strategy_scores.svg": "8e17e47213387dd3084a35092481a89e5e16e062259cdea905eb9d9721ea1453",
+    "02_budget_effect.svg": "1c9f36523df059096a6028854d5954eaae5281111213d80e1756dddd1b47b50c",
+    "03_coverage_relationship.svg": "1c055e1b97176446b3bb410b7d644d149c4b12a19af0092b8abd207148d936ca",
+    "04_equal_coverage.svg": "091ad23990c89b7ff3adac017334185321e08503fcacd5cb65d17576352bc146",
+    "05_matched_contrasts.svg": "d155bc39b592dee4859f39484c42574fb313bc46809cbe6321983f21699d0def",
+    "06_computational_cost.svg": "1cf19ac80ab052126ec3ff599f9623a7564b70ad4b411d75b9a8ba6bf6272b3a"
+  }
+}

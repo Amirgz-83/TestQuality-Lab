@@ -35,10 +35,10 @@
 
 ## Phase 4 - Analysis
 
-- [ ] Statistical analysis
-- [ ] Scientific visualizations
-- [ ] Research question evaluation
-- [ ] Threats to validity
+- [x] Statistical analysis
+- [x] Scientific visualizations
+- [x] Research question evaluation
+- [x] Threats to validity
 
 ## Phase 5 - Final Documentation
 

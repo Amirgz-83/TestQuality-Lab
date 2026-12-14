@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img">
+<title>5 | Matched strategy contrasts</title>
+<rect width="800" height="440" fill="white"/>
+<text x="32.000" y="32.000" font-family="Arial, sans-serif" font-size="22" fill="#263746" text-anchor="start" font-weight="bold">5 | Matched strategy contrasts</text>
+<text x="32.000" y="54.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Median of three seed differences per condition, then median across nine conditions.</text>
+<text x="32.000" y="418.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="start" font-weight="normal">TQL-001 / main-001 | Positive values favor the first strategy; H3 threshold = 5 pp.</text>
+<text x="40.000" y="112.000" font-family="Arial, sans-serif" font-size="14" fill="#263746" text-anchor="start" font-weight="normal">Boundary - Example</text>
+<rect x="245.000" y="94.000" width="366.667" height="25.000" fill="#56789a"/>
+<text x="619.667" y="112.000" font-family="Arial, sans-serif" font-size="13" fill="#263746" text-anchor="start" font-weight="bold">40.74 pp</text>
+<text x="40.000" y="188.000" font-family="Arial, sans-serif" font-size="14" fill="#263746" text-anchor="start" font-weight="normal">Property - Example</text>
+<rect x="245.000" y="170.000" width="216.000" height="25.000" fill="#15765f"/>
+<text x="469.000" y="188.000" font-family="Arial, sans-serif" font-size="13" fill="#263746" text-anchor="start" font-weight="bold">24.00 pp</text>
+<text x="40.000" y="264.000" font-family="Arial, sans-serif" font-size="14" fill="#263746" text-anchor="start" font-weight="normal">Boundary - Property</text>
+<rect x="245.000" y="246.000" width="138.462" height="25.000" fill="#56789a"/>
+<text x="391.462" y="264.000" font-family="Arial, sans-serif" font-size="13" fill="#263746" text-anchor="start" font-weight="bold">15.38 pp</text>
+<line x1="245.000" y1="300.000" x2="245.000" y2="307.000" stroke="#526471" stroke-width="1"/>
+<text x="245.000" y="323.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="middle" font-weight="normal">0</text>
+<line x1="335.000" y1="300.000" x2="335.000" y2="307.000" stroke="#526471" stroke-width="1"/>
+<text x="335.000" y="323.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="middle" font-weight="normal">10</text>
+<line x1="425.000" y1="300.000" x2="425.000" y2="307.000" stroke="#526471" stroke-width="1"/>
+<text x="425.000" y="323.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="middle" font-weight="normal">20</text>
+<line x1="515.000" y1="300.000" x2="515.000" y2="307.000" stroke="#526471" stroke-width="1"/>
+<text x="515.000" y="323.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="middle" font-weight="normal">30</text>
+<line x1="605.000" y1="300.000" x2="605.000" y2="307.000" stroke="#526471" stroke-width="1"/>
+<text x="605.000" y="323.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="middle" font-weight="normal">40</text>
+<line x1="695.000" y1="300.000" x2="695.000" y2="307.000" stroke="#526471" stroke-width="1"/>
+<text x="695.000" y="323.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="middle" font-weight="normal">50</text>
+<line x1="245.000" y1="300.000" x2="695.000" y2="300.000" stroke="#526471" stroke-width="1"/>
+<text x="470.000" y="347.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="middle" font-weight="normal">Mutation-score difference (percentage points)</text>
+<line x1="290.000" y1="166.000" x2="290.000" y2="202.000" stroke="#17222e" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="290.000" y="215.000" font-family="Arial, sans-serif" font-size="10" fill="#263746" text-anchor="middle" font-weight="normal">5 pp</text>
+</svg>

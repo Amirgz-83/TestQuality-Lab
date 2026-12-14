@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.5.0] — 2026-12-14
+
+- Reproduced descriptive statistics and predefined H1–H3 evaluations from the archived main dataset.
+- Added six deterministic SVG figures and their manifest, paired comparison tables and documented threats to validity.
+- Verified 102 local development and regression test methods.
+- Registered the companion academic PDF reference and prepared the 25/31 milestone. Raw evidence and original protocol/hypotheses remain unchanged.
+- Final documentation and release v1.0.0 remain pending.
+
 ## [0.4.0] - 2026-12-14
 
 ### Research milestone

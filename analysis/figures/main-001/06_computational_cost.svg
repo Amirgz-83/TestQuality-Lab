@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="440" viewBox="0 0 800 440" role="img">
+<title>6 | Computational cost by strategy</title>
+<rect width="800" height="440" fill="white"/>
+<text x="32.000" y="32.000" font-family="Arial, sans-serif" font-size="22" fill="#263746" text-anchor="start" font-weight="bold">6 | Computational cost by strategy</text>
+<text x="32.000" y="54.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Median of suite runtimes and median input-preparation durations (27 suites each).</text>
+<text x="32.000" y="418.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="start" font-weight="normal">TQL-001 / main-001 | Different units and scales; timing on a single Windows machine.</text>
+<text x="45.000" y="92.000" font-family="Arial, sans-serif" font-size="15" fill="#263746" text-anchor="start" font-weight="bold">Baseline execution</text>
+<text x="45.000" y="140.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Example</text>
+<rect x="45.000" y="148.000" width="259.172" height="17.000" fill="#56789a"/>
+<text x="45.000" y="181.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">47.800 us</text>
+<text x="45.000" y="205.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Boundary</text>
+<rect x="45.000" y="213.000" width="272.727" height="17.000" fill="#15765f"/>
+<text x="45.000" y="246.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">50.300 us</text>
+<text x="45.000" y="270.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Property</text>
+<rect x="45.000" y="278.000" width="264.052" height="17.000" fill="#925c24"/>
+<text x="45.000" y="311.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">48.700 us</text>
+<text x="45.000" y="360.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="start" font-weight="normal">Linear scale: 0 to 55.3 us</text>
+<text x="425.000" y="92.000" font-family="Arial, sans-serif" font-size="15" fill="#263746" text-anchor="start" font-weight="bold">Input preparation</text>
+<text x="425.000" y="140.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Example</text>
+<rect x="425.000" y="148.000" width="2.339" height="17.000" fill="#56789a"/>
+<text x="425.000" y="181.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">0.372 ms</text>
+<text x="425.000" y="205.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Boundary</text>
+<rect x="425.000" y="213.000" width="2.493" height="17.000" fill="#15765f"/>
+<text x="425.000" y="246.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">0.397 ms</text>
+<text x="425.000" y="270.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">Property</text>
+<rect x="425.000" y="278.000" width="272.727" height="17.000" fill="#925c24"/>
+<text x="425.000" y="311.000" font-family="Arial, sans-serif" font-size="12" fill="#263746" text-anchor="start" font-weight="normal">43.374 ms</text>
+<text x="425.000" y="360.000" font-family="Arial, sans-serif" font-size="11" fill="#263746" text-anchor="start" font-weight="normal">Linear scale: 0 to 47.7 ms</text>
+</svg>

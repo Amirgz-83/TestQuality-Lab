@@ -1,6 +1,20 @@
 # TestQuality Lab
 
-## Current milestone: v0.4.0 — Experimental evaluation complete
+## Current milestone: v0.5.0 — Statistical analysis
+
+**Progress:** 25/31 tasks (80.6%). **Author:** Amirhossein Goudarzi.
+
+The main campaign comprises 81 suites and 1,755 suite-mutant pairs. All three predefined descriptive hypothesis criteria are met; no significance claims are made. Boundary-value testing achieved the highest mean suite mutation score (79.99%), followed by property-based (64.80%) and example-based (33.80%) testing in this benchmark.
+
+- [Reproducible statistical analysis](docs/STATISTICAL_ANALYSIS.md)
+- [Scientific visualizations and validity assessment](docs/SCIENTIFIC_VISUALIZATIONS.md)
+- [Hypothesis evaluation](analysis/main-001/hypothesis_evaluation.json)
+- [Six SVG figures](analysis/figures/main-001/)
+- [Academic statistical analysis PDF on Google Drive](https://drive.google.com/file/d/1R12pICFRccrF1wUxVMsNpYFQzem6L50N/view) — SHA256 of the provided local PDF: `c05f74ee5485f6624efbe3db569e227715d573d4a4de96d7e4ddcc82dc8d9bf4` (Drive permissions may be restricted).
+
+GitHub is the canonical technical record; Drive contains readable reports and manually verified versioned documentation snapshots. Final academic report and reproduction guide remain pending.
+
+## Milestone: v0.4.0 — Experimental evaluation complete
 
 **Project author:** Amirhossein Goudarzi  
 **Research ID:** TQL-001  
