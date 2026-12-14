@@ -140,3 +140,16 @@ artifact, not a peer-reviewed publication.
 Amirhossein Goudarzi
 
 GitHub: https://github.com/Amirgz-83
+
+
+## Architecture and Academic Portfolio
+
+- [Software Architecture](docs/SOFTWARE_ARCHITECTURE.md)
+- [Research Design Brief](docs/RESEARCH_DESIGN_BRIEF.md)
+
+The technical repository provides version-controlled
+research evidence. Google Drive complements it with
+readable academic documents and milestone snapshots.
+
+The architecture is proposed and has not yet been
+validated through implementation or experiments.

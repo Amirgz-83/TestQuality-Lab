@@ -6,7 +6,7 @@ Project ID: TQL-001
 Start date: 2026-12-14
 Version: 0.2.0
 Current phase: Implementation
-Progress: 10/31 tasks (32.3%)
+Progress: 11/31 tasks (35.5%)
 
 ## Completed Phases
 
@@ -78,7 +78,7 @@ https://github.com/users/Amirgz-83/projects/2
 - Google Drive uploads remain manual.
 - Live synchronization is unavailable.
 - The previous uploaded snapshot is version 0.1.0.
-- Version 0.2.0 snapshot upload is pending.
+- Version 0.2.0 snapshot uploaded; downloaded-copy checksum verification pending.
 
 ## Known Limitations
 
@@ -96,3 +96,14 @@ The protocol remains subject to pilot validation.
 
 No main experimental data have been collected.
 No empirical findings have been established.
+
+
+## Implementation Progress
+
+- TASK-011: Software architecture documented.
+- Three functional contracts specified.
+- Component responsibilities and interfaces defined.
+- Independent test oracle design specified.
+- Academic research design brief prepared.
+- Architecture implementation and validation remain pending.
+- Next task: TASK-012 - Core Modules.

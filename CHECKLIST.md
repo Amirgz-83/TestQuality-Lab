@@ -18,7 +18,7 @@
 
 ## Phase 2 - Implementation
 
-- [ ] Software architecture
+- [x] Software architecture
 - [ ] Core modules
 - [ ] Unit tests
 - [ ] Boundary tests
