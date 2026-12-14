@@ -3,45 +3,65 @@
 Project ID: TQL-001
 Project: TestQuality Lab
 Start date: 2026-12-14
-Version: 0.0.0
-Current phase: Initialization
-Progress: 4/31 tasks (12.9%)
+Version: 0.1.0
+Current phase: Research Design
+Progress: 5/31 tasks (16.1%)
 
-## Completed Tasks
+## Completed Phase
+
+Phase 0 - Initialization
 
 - TASK-001: System assessment
 - TASK-002: Local environment setup
 - TASK-003: GitHub repository setup
 - TASK-004: Google Drive workspace setup
+- TASK-005: Documentation synchronization
 
-## Current Task
+## Current Phase
 
-TASK-005: Documentation synchronization
+Phase 1 - Research Design
 
-## Technical Decisions
+## Upcoming Activities
 
+- Literature review
+- Research proposal
+- Research questions
+- Research hypotheses
+- Experimental protocol
+
+## Development Environment
+
+- Windows 10 x64
 - Python 3.12.2
-- Dedicated virtual environment
-- Native Windows development
+- Dedicated Python virtual environment
+- Git and Visual Studio Code
 - Main development branch: main
-- GitHub as the primary repository
-- Google Drive as the documentation mirror
-- One-way documentation synchronization
-- Local project storage on drive E
 
 ## Repository
 
 https://github.com/Amirgz-83/TestQuality-Lab
 
-## Google Drive Workspace
+## Project Management
 
-- Location: 02 - Software Engineering/TestQuality-Lab
-- Repository Mirror folder created
-- References folder created
-- Parent project folder: restricted access
-- Limited access enabled
-- Synchronization pending
-- Child folder permissions pending verification
+https://github.com/users/Amirgz-83/projects/2
+
+## Documentation Workflow
+
+- GitHub is the primary version-controlled repository.
+- Google Drive stores versioned documentation snapshots.
+- Documentation export is automated using PowerShell.
+- Archives are generated from committed Git files.
+- Archive integrity is verified using SHA256.
+- Google Drive uploads are performed manually.
+- Live synchronization is not currently available.
+
+## Infrastructure Limitations
+
+- Google Cloud Console returned HTTP 403.
+- Google Drive Desktop download returned HTTP 404.
+- A semi-automated export workflow was selected.
+- Initial archive integrity was successfully verified.
+- The final initialization snapshot requires manual upload.
 
 ## Research Status
 
