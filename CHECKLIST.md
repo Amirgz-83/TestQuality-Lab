@@ -1,4 +1,4 @@
-﻿# Project Checklist
+# Project Checklist
 
 ## Phase 0 - Initialization
 
@@ -23,7 +23,7 @@
 - [x] Unit tests
 - [x] Boundary tests
 - [x] Property-based tests
-- [ ] Continuous integration
+- [x] Continuous integration
 
 ## Phase 3 - Experiments
 

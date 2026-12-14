@@ -1,4 +1,33 @@
-﻿# Changelog
+# Changelog
+
+## [0.3.0] - 2026-12-14
+
+### Added
+
+- Three deterministic Python benchmark modules.
+- Specification-derived reference oracles.
+- Example-based and boundary-focused input catalogs.
+- Hypothesis-based input generation.
+- Development and regression verification suite.
+- Pinned research dependencies.
+- GitHub Actions continuous integration.
+- Academic implementation and verification report.
+- Cross-references between GitHub and Google Drive.
+
+### Verified
+
+- 42 local development and regression test methods.
+- 81 experimental input suite conditions.
+- Successful GitHub Actions run #1.
+- Implementation evidence revision: 1e55c03.
+
+### Limitations
+
+- Mutation engine implementation remains pending.
+- Pilot and main experimental evaluation remain pending.
+- Google Drive synchronization remains semi-automated.
+- No main experimental findings are available.
+
 
 ## [0.2.0] - 2026-12-14
 
