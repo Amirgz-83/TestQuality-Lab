@@ -19,7 +19,7 @@
 ## Phase 2 - Implementation
 
 - [x] Software architecture
-- [ ] Core modules
+- [x] Core modules
 - [ ] Unit tests
 - [ ] Boundary tests
 - [ ] Property-based tests

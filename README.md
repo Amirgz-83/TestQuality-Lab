@@ -11,7 +11,7 @@ Project ID: TQL-001
 
 Version: 0.2.0
 
-Status: Research design documented; implementation pending.
+Status: Core benchmark implemented; formal testing and pilot validation pending.
 
 ## Abstract
 
@@ -121,10 +121,10 @@ Citation metadata is available in
 
 ## Research Status and Limitations
 
-This repository currently contains the proposed
+This repository currently contains the implemented core benchmark and the proposed
 research design and academic documentation.
 
-Implementation and pilot validation remain pending.
+Further implementation and pilot validation remain pending.
 
 The preliminary literature review is not a
 systematic literature review.
@@ -153,3 +153,17 @@ readable academic documents and milestone snapshots.
 
 The architecture is proposed and has not yet been
 validated through implementation or experiments.
+
+
+## Core Benchmark Implementation
+
+The three deterministic Python benchmark modules
+are available under src/testquality_lab/benchmark.
+
+See [Core Modules](docs/CORE_MODULES.md) for
+functional contract traceability and preliminary
+engineering verification.
+
+Development smoke checks are available in
+tests/smoke_core.py. These checks are not part
+of the main experimental dataset.

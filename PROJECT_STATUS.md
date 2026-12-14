@@ -6,7 +6,7 @@ Project ID: TQL-001
 Start date: 2026-12-14
 Version: 0.2.0
 Current phase: Implementation
-Progress: 11/31 tasks (35.5%)
+Progress: 12/31 tasks (38.7%)
 
 ## Completed Phases
 
@@ -106,4 +106,12 @@ No empirical findings have been established.
 - Independent test oracle design specified.
 - Academic research design brief prepared.
 - Architecture implementation and validation remain pending.
-- Next task: TASK-012 - Core Modules.
+- TASK-012: Core benchmark modules implemented.
+
+- Three deterministic benchmark modules implemented.
+- Package metadata defined in pyproject.toml.
+- Preliminary smoke tests passed in the local environment.
+- Functional contract traceability documented.
+- Formal test suites and independent oracles remain pending.
+- No main experimental data collected.
+- Next task: TASK-013 - Unit Testing.

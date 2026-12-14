@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "testquality-lab"
+version = "0.2.0"
+description = "Deterministic Python benchmark for empirical software testing research"
+readme = "README.md"
+requires-python = ">=3.12,<3.13"
+authors = [{name = "Amirhossein Goudarzi"}]
+dependencies = []
+
+[tool.setuptools.packages.find]
+where = ["src"]
