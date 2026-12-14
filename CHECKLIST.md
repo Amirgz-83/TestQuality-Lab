@@ -12,7 +12,7 @@
 
 - [x] Literature review
 - [x] Research proposal
-- [ ] Research questions
+- [x] Research questions
 - [ ] Research hypotheses
 - [ ] Experimental protocol
 
