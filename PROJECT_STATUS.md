@@ -5,7 +5,7 @@ Project: TestQuality Lab
 Start date: 2026-12-14
 Version: 0.1.0
 Current phase: Research Design
-Progress: 8/31 tasks (25.8%)
+Progress: 9/31 tasks (29.0%)
 
 ## Completed Phase
 
@@ -83,4 +83,8 @@ No research findings are available.
 - Three research questions defined.
 - Coverage similarity criteria specified.
 - Experimental metrics operationally defined.
-- Next task: TASK-009 - Research Hypotheses.
+- TASK-009: Research hypotheses and evaluation criteria documented.
+- Three directional research hypotheses defined.
+- Practical evaluation thresholds documented.
+- Descriptive interpretation rules established.
+- Next task: TASK-010 - Experimental Protocol.

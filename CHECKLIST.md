@@ -13,7 +13,7 @@
 - [x] Literature review
 - [x] Research proposal
 - [x] Research questions
-- [ ] Research hypotheses
+- [x] Research hypotheses
 - [ ] Experimental protocol
 
 ## Phase 2 - Implementation
