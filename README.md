@@ -308,3 +308,15 @@ verification procedures, and research limitations.
 The mutation execution runner and pilot study
 remain pending. Candidate counts are not mutation
 scores or empirical research conclusions.
+
+## Python-first documentation automation
+
+The documentation exporter is implemented in Python and tested with disposable Git repositories. From the repository root, with the research environment active:
+
+```sh
+python scripts/export_docs.py
+```
+
+The exporter checks the committed revision against the remote main branch and produces a versioned ZIP and SHA-256 sidecar. Upload both files manually to the [Google Drive Repository Mirror](https://drive.google.com/drive/folders/16ZytHp3xCz57KZtm0RHYiDbnmTTQbOwp), then compare the downloaded copy using `python scripts/export_docs.py --verify-copy LOCAL_ZIP DOWNLOADED_ZIP` (replace the placeholders with actual paths).
+
+See [ADR-001](docs/adr/ADR-001-PYTHON-AUTOMATION.md) for the design decision and limitations. Earlier release tags retain the legacy automation. Live Drive synchronization is not provided.

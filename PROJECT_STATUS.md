@@ -197,3 +197,12 @@ No mutation detection findings have been established.
 - No main experimental findings have been established.
 
 Next activity: Mutation execution and validation.
+
+## Python-first automation migration (ADR-001)
+
+- Documentation export and checksum comparison moved to Python.
+- Six integration tests added to the development verification suite.
+- Legacy exporter retired from the main development branch after local verification; prior tags retain it.
+- Google Drive uploads remain manual; snapshot integrity is verified by comparing the downloaded file.
+- Migration does not change the main research checklist (16/31).
+- Mutation candidate generation completed; isolated execution and classification remain pending.
