@@ -216,3 +216,13 @@ Next activity: Mutation execution and validation.
 - Research checklist remains 16/31 pending campaign infrastructure and confirmation of the original checklist entry.
 - Coverage, runtime measurement, pilot and main experiments remain pending.
 - Next activity: coverage and measurement infrastructure.
+
+### Baseline measurement infrastructure
+
+- Separate statement and branch coverage measurement implemented.
+- One warm-up and five timed repetitions per suite implemented.
+- Seven new measurement verification tests passed locally.
+- Coverage.py 7.13.3 pinned.
+- Pilot and main campaign orchestration remain pending.
+- Main experimental data not collected.
+- Next activity: campaign preparation and pilot evaluation.

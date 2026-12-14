@@ -328,3 +328,7 @@ The mutation runner executes frozen suites in separate bounded Python processes 
     python scripts/verify_mutation_runner.py
 
 Engineering fixtures are not pilot or main experimental results. Coverage, timing and campaign orchestration remain pending.
+
+## Baseline measurement
+
+See [Baseline Measurement](docs/BASELINE_MEASUREMENT.md) for separate statement coverage, branch coverage and uninstrumented suite timing. Engineering verification: `python scripts/verify_measurement.py`. Main data collection remains pending.
