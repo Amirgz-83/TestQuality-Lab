@@ -1,0 +1,36 @@
+{
+  "author": "Amirhossein Goudarzi",
+  "dataset": "main-001",
+  "source_commit": "19e807acc8c589b916be9532873654184cb0beb1",
+  "completion_sha256": "55905c6d110a60e132c47976375017b194e0472786163b77fdd175935d88b6f4",
+  "suites": 81,
+  "pairs": 1755,
+  "killed": 1014,
+  "H1": {
+    "status": "Supported",
+    "median_rho": 0.6766080106446328,
+    "defined_modules": 3
+  },
+  "H2": {
+    "status": "Supported",
+    "eligible": 45,
+    "threshold_met": 40,
+    "same_seed_eligible": 16,
+    "same_seed_threshold_met": 12,
+    "same_seed_identical_elements": 5,
+    "same_seed_identical_elements_threshold_met": 2,
+    "near_coverage_eligible": 45,
+    "max_delta_pp": 61.53846153846154
+  },
+  "H3": {
+    "status": "Supported",
+    "median_delta_pp": 24.0,
+    "module_budget_conditions": 9
+  },
+  "median_condition_contrasts_pp": {
+    "property-example": 24.0,
+    "boundary-example": 40.74074074074074,
+    "boundary-property": 15.384615384615387
+  },
+  "scope": "Descriptive criteria only; no significance tests. H2 primary uses all eligible cross-strategy pairs; same-seed subset reported separately. No unresolved or excluded mutants in this dataset."
+}
