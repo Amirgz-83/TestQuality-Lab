@@ -5,7 +5,7 @@ Project: TestQuality Lab
 Start date: 2026-12-14
 Version: 0.1.0
 Current phase: Research Design
-Progress: 5/31 tasks (16.1%)
+Progress: 6/31 tasks (19.4%)
 
 ## Completed Phase
 
@@ -61,9 +61,17 @@ https://github.com/users/Amirgz-83/projects/2
 - Google Drive Desktop download returned HTTP 404.
 - A semi-automated export workflow was selected.
 - Initial archive integrity was successfully verified.
-- The final initialization snapshot requires manual upload.
+- The final initialization snapshot was uploaded to Google Drive.
 
 ## Research Status
 
 No experiments have been conducted.
 No research findings are available.
+
+## Research Design Progress
+
+- TASK-006: Preliminary literature review completed.
+- Four primary academic references documented.
+- Publication metadata and DOI references checked.
+- Full-text review remains a follow-up activity.
+- Next task: TASK-007 - Research Proposal.
