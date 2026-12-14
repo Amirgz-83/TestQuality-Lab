@@ -177,3 +177,23 @@ No empirical findings have been established.
 
 No main experimental data have been collected.
 No mutation detection findings have been established.
+
+
+## Experimental Infrastructure Progress
+
+### TASK-017 - Mutation Engine Development
+
+- First-order AST mutation generator implemented.
+- Five mutation operator categories supported.
+- Stable mutant identifiers and source fingerprints implemented.
+- Structural deduplication and compilation validation implemented.
+- Deterministic candidate selection implemented.
+- Nine new mutation engine verification tests passed locally.
+- Original benchmark sources preserved.
+- Candidate inspection and manifest export available.
+- Candidate generation does not constitute a mutation experiment.
+- Isolated mutant execution and outcome classification remain pending.
+- Mutation testing checklist acceptance remains pending.
+- No main experimental findings have been established.
+
+Next activity: Mutation execution and validation.

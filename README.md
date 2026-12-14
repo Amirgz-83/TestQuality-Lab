@@ -281,3 +281,30 @@ Restricted links require authorized access.
 Development verification is not evidence of the
 comparative effectiveness of testing strategies.
 Main mutation experiments remain pending.
+
+
+## AST-Based Mutation Engine
+
+TestQuality Lab includes a lightweight first-order
+mutation generator implemented using Python AST.
+
+Implementation:
+
+src/testquality_lab/mutation_engine.py
+
+The generator supports five mutation operator
+categories, stable identifiers, structural
+deduplication, compilation validation, and
+deterministic candidate selection.
+
+Candidate generation can be inspected with:
+
+    python scripts/inspect-mutants.py
+
+See [Mutation Engine](docs/MUTATION_ENGINE.md)
+for the operator specification, design rationale,
+verification procedures, and research limitations.
+
+The mutation execution runner and pilot study
+remain pending. Candidate counts are not mutation
+scores or empirical research conclusions.
