@@ -239,3 +239,12 @@ Next activity: Mutation execution and validation.
 - Report: docs/PILOT_STUDY_REPORT.md.
 - Main campaign controller and protocol validation remain pending.
 - Official checklist count unchanged pending checklist reconciliation.
+
+## Main Experiment 001 - Evidence Validation
+
+- Main campaign completed at source revision 19e807a.
+- 81 suites, 65 mutants, 1,755 pairs; zero unresolved outcomes.
+- 15/15 data hashes and 49,725 mutant replay calls verified.
+- Raw evidence and report prepared for version control; PDF linked in README.
+- Formal hypothesis assessment and checklist reconciliation pending.
+- No additional main run is required for the validated dataset.

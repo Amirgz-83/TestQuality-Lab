@@ -347,3 +347,15 @@ with no unresolved outcomes. These observations are not main-study findings.
 PDF SHA256: `d066baace9be2e8a8f740e407ce7f17c9e397ff1dede1f42d7a60a24912f5a75`
 
 The PDF requires authorized Drive access.
+
+## Main Experiment 001 - Validated Evidence
+
+- [Raw main experiment dataset](data/main/main-001/)
+- [Main experiment results and data validation](docs/MAIN_EXPERIMENT_RESULTS.md)
+- [Academic PDF on Google Drive](https://drive.google.com/file/d/1kwd9lQMyNco67kaCywty7BmH7BxBGHKU/view)
+- [Reproduction source revision](https://github.com/Amirgz-83/TestQuality-Lab/tree/19e807acc8c589b916be9532873654184cb0beb1)
+- Validation tool: `scripts/validate_main.py`.
+- PDF SHA256: `c588a73451bdef491137497841995bf8e64b449a0e8dfef07cc98f2cca7884d7`.
+- Original evidence ZIP SHA256: `b57db086e8f9844986fc2b4571888bf40b554bc5c35e2526ee162b2b051aae05`.
+
+All 81 suites and 1,755 suite-mutant pairs completed; 1,014 killed and 741 survived. All 15 data hashes and 49,725 behavioral replay calls matched. Pilot data remain separate. These are descriptive results; formal hypothesis assessment is pending.

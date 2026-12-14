@@ -1,0 +1,28 @@
+{
+  "baseline_suites": 81,
+  "completed_pairs": 1755,
+  "file_sha256": {
+    "baseline_measurements.json": "466e6e880a54876a2fe17d3a5a395afe28de1afe45f289062c00f2c3e8f49330",
+    "baseline_progress.jsonl": "4ec40fe0e07e24d4d728e954bf06d053945193755ab59a51a5f92d7a99e94a0e",
+    "common_set_exclusions.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "config.json": "9c04e9376ffc9fcb38bd62531ec416e82ddf1c779a62bb6ba1c3f181b433e251",
+    "coverage.csv": "7b7350060d3b27c2df306bf3fe9679af2e441985e64aee169be29530250b96c2",
+    "environment.json": "9d6423371b76887b2f32eeeebc99e1357b45812e98158f882f95e1048fc54c61",
+    "frozen_suites.json": "132bf0d69d79e478fbb5031926f925d947e0a392fbf7c1ac0da73b048cdf2820",
+    "inputs.jsonl": "f722fb68eb3f0f14d2225acc21837ba6ba9987d57990a50ed9cb6caacd328464",
+    "main_summary.csv": "4f51d4c7351387bbe40f1ac383814494a9c31a5da335b1937cfc3e7fe887a6e4",
+    "mutant_manifest.json": "c0419caad1531fc56fff018ce56cf744db86317add4f3f16d2695764cf926895",
+    "mutants.csv": "a0c1b8bff3e07490c94b0a31873ad324a5b1b81f5d84a55c25b4bdd726bd5997",
+    "mutation_results.csv": "c67bb6233ce4d8434e4450091b8e0dc2c144934da1836de15971803ee3054543",
+    "mutation_runs.jsonl": "c5d438db0b6d3335251cb38549bf30e50226549767097cf6ea31c8ca437dd02e",
+    "suites.csv": "de241215dc0a8efd276bf8b70134735831830ec73a8f4bc17b23eaec218f40ee",
+    "timing.csv": "7990dee00967d2870bdadff0867fdd07968e35308da27cf5049f64414baaab0f"
+  },
+  "main_experiment": true,
+  "mutation_campaign_duration_ns": 93802141100,
+  "phase": "MAIN",
+  "pilot_included": false,
+  "source_commit": "19e807acc8c589b916be9532873654184cb0beb1",
+  "status": "REVIEW_REQUIRED",
+  "unresolved_pairs": 0
+}

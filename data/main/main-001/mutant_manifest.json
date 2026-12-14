@@ -1,0 +1,2383 @@
+[
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:15",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "dd81be00fc092a44dc062abea8f2837d9ab21a2d30c54ee093a3f0fe64308942",
+    "mutant_id": "116a7e4b5de1bb4c25b1b12e7f624eaf6ce7121fed728d510140f40d95d594cb",
+    "operator": "boundary",
+    "original_expression": "LtE()",
+    "replacement_expression": "Lt()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 < ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:25",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "27e287011bbf2baec58a24c2537dc4dac64825e3de7311ef0f0dc533d752f9b1",
+    "mutant_id": "13c6f5450cf73dbcaa9eb439e02a56085bbf106656786393b0ad118a517d2ffc",
+    "operator": "constant",
+    "original_expression": "Constant(value=65)",
+    "replacement_expression": "Constant(value=66)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 66:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:13",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "c1a3125e94ae96656fed097d7b7c385a5540086c2a98ac88603e251d804b0963",
+    "mutant_id": "15552ffd5402553ed444594c5d339111ccbeb0ce4639625bce40fdbe8466f1ac",
+    "operator": "constant",
+    "original_expression": "Constant(value=18)",
+    "replacement_expression": "Constant(value=19)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 19 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:19",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "45b02fc215752298af69bc08dd58872b40ab1c22998599f695adca46aceb8e3b",
+    "mutant_id": "1c3638086449fb3eef31afa7a6cb188df53624fd4cd93fa8c1f22baf3d311166",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age >= 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "2398e306431409190abbe8908eec386d58deb65d7ba48346b3bd3cb6b0e35f12",
+    "mutant_id": "1c6a5e29e1a6b7283a91f81d3a2f9bd6fafd470e540b673893026b6325fa9708",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "replacement_expression": "LtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age <= 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "635e0588d570a5fcc9b3ff9fd5c50a2c2290c09a5194c4babb54c18f04cbe0ec",
+    "mutant_id": "1d8fb3255cc67079f7444aa4777e4ef7db70b7b800929001eaa52b3b942bd948",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "replacement_expression": "LtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) <= 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        3
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "35e7f30abafc1ff95baf273a1bbeaca3df1c2cdcb9cb02e2cd1aeee70afe2759",
+    "mutant_id": "2dfb51c09348d5df01c3b1aeccc426b4cddaf920b9e93216f8f974ec57f9457a",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 and age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:23",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "d8b60a5beab09492fdf50877f2f33eb15b6c7100a023e853c4d2747f4ede6f11",
+    "mutant_id": "3b73a6660162beeaf8511a28aee1992ede36130739309c792eeda077615587c3",
+    "operator": "constant",
+    "original_expression": "Constant(value=8)",
+    "replacement_expression": "Constant(value=9)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 9 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:28",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "bdf6a90f1f4b898a5faf6f5c83891b3cc681d04e88871d95c74fdf52640008e6",
+    "mutant_id": "48ca6daa93a962db37a011a3ca267bf389be497094e9b7a4468830b200754b8e",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) >= 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:28",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "9e812e97b6b07867a3bb51e2ddbf49d80a9f137099ad9bb03915569ac7a83eae",
+    "mutant_id": "4cef966e3e74a5da03f5c51a646101175e778d1cc3237d42481cc9d641286e37",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) >= 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "d16e653799f7b9bb8f9c8d41ca36f500213fb8c62f39ffa8a551775f8420be21",
+    "mutant_id": "53966591ea7fd662e879c65fb912f0733ae68c28ddc4417e91e11817f24405fe",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 and len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "22:44",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "da1532576edc31e12d5cf34afc3adb65cd806a7b8ecf6a318e21ddaeaf85d3ff",
+    "mutant_id": "6636999d8a2c1556de6044e714547626b7e89a83719d5ba33a5ce65769c6f414",
+    "operator": "constant",
+    "original_expression": "Constant(value=32)",
+    "replacement_expression": "Constant(value=33)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 33:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "comparators",
+        1
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:34",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "9de819ade85f798c41b94273354d1d920ee2e9d6c5b992798a346794d95ca9e4",
+    "mutant_id": "6680b12ac83ac52998b4f53d0ad8bdcc9687eb60061f1402feb36a451b63cd54",
+    "operator": "constant",
+    "original_expression": "Constant(value=126)",
+    "replacement_expression": "Constant(value=127)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 127 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "27:8",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "0db9fbe8bb46c85d274b4452afadaf2d43b68aa67a48945fb8d232af65d5c5bf",
+    "mutant_id": "7332cf7cab5154e1fd46d881a5f5ba774c55e721040f4d1095d6d4228905013b",
+    "operator": "boolean",
+    "original_expression": "And()",
+    "replacement_expression": "Or()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) or any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "65e34a9e601685dcca33292c51e6642d400e1f44fe27f8cd0bd5997a787f6f36",
+    "mutant_id": "74ae41fd3b068ceb3968e0394faaa0436306c41d22c8f668ddb083b8df1bcbfc",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "replacement_expression": "LtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) <= 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "ops",
+        1
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:15",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "289aeedac02ce80845cab3cf849d4a2613fc26422782f2213e8a5bcc6b50b698",
+    "mutant_id": "7bbea923de5ed3d82de88e810495192de1016fea3c1a34dce58d1b8cc2fad907",
+    "operator": "boundary",
+    "original_expression": "LtE()",
+    "replacement_expression": "Lt()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) < 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "10:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "99a4a896f872e4f4d9ec82d186fbfe527e47c03f1afe0aa7ecdc2904dc5dd942",
+    "mutant_id": "817d6e86849eb051521e360a2058026483973cdcb56999761a43eb6a90bb0986",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) and (not isinstance(password, str)):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "slice",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "17:16",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "ac700fa439194b3952662f33eda491882ed7c80bc0fcf90ef235405a29ba9b02",
+    "mutant_id": "8aa9bf23607473905c5e85869cd25e5c9a6ede93eb39ac3d145abdbb0ddab19c",
+    "operator": "constant",
+    "original_expression": "Constant(value=0)",
+    "replacement_expression": "Constant(value=1)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[1] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "left",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "24:15",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "36984a186474ea542bf90fde383cb1d188fddfe87f48e1b4a2c8d92036bc6a59",
+    "mutant_id": "8e93a0851884c5e441a5dedb48d0a0df1ab4fb07e9f5c179e2cd6f4f2238c7b6",
+    "operator": "constant",
+    "original_expression": "Constant(value=32)",
+    "replacement_expression": "Constant(value=33)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((33 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        1
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "8:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "d8221f2ab79e3a857eeeb7774fcb9351ccc4fdd652136ec6a8f259a686bf7efb",
+    "mutant_id": "a8a7baad33b92e9c101e404aab80b5ca35ec26ccedf772c464eeaf402cab5b00",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) and isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:7",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "b83f9a54c4c5c313fc252016d65f028a0ca99afe0bddf16f3343b99efa794090",
+    "mutant_id": "b2e422284167c861cb786fa985c0a665ecd6d4bf610df7b36d22b6b51eca38fe",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 and len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:23",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "6a74acc0c6e1f8fb3bb734bb03e851aa88afa34768cb0cd51ff108b6bf59fec0",
+    "mutant_id": "cb069008c3e4527b5bdf6172f86365394c7380db824dd5aa24eb885ada6ed80c",
+    "operator": "constant",
+    "original_expression": "Constant(value=3)",
+    "replacement_expression": "Constant(value=4)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 4 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "comparators",
+        0
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "19:23",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "89f9de83955aeda58cf6f69dfdfea2aad959f78e7707045775fcd25fd71f07d9",
+    "mutant_id": "cc8fe1d2bc0bf9043437b80c1b3ca88701d71bce81da21cc9a1d554adbdffacc",
+    "operator": "arithmetic",
+    "original_expression": "Add()",
+    "replacement_expression": "Sub()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters - digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:44",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "1050018e0a0f8279d754dd034902aac8c5895e83e2a5962f58afb482206c1e5a",
+    "mutant_id": "e682a2aedf8ef8fbf02e082a06a9edd4d8a9aa9e696d21e0304ebcae9d226709",
+    "operator": "constant",
+    "original_expression": "Constant(value=16)",
+    "replacement_expression": "Constant(value=17)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 17:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits + '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        2
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "operand",
+        null
+      ],
+      [
+        "args",
+        0
+      ],
+      [
+        "elt",
+        null
+      ],
+      [
+        "comparators",
+        0
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "19:23",
+    "main_selected": true,
+    "module": "validator",
+    "mutant_fingerprint": "ba3bea115b510ce8c78a8b62ea2a70597f4bf2410ff4db9162d75ba5fd51508c",
+    "mutant_id": "e9cc12cb9cb2ddde761f08de2335eb8c8292e7e538133d7c9f33f4aa75799658",
+    "operator": "arithmetic",
+    "original_expression": "Add()",
+    "replacement_expression": "Sub()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M01: Synthetic registration validation, not an authentication policy.\"\"\"\nfrom string import ascii_letters, digits\n\ndef validate_registration(age: int, username: str, password: str) -> bool:\n    \"\"\"Return whether all registration rules hold; reject incorrect types.\"\"\"\n    if not isinstance(age, int) or isinstance(age, bool):\n        raise TypeError('age must be an integer, not bool')\n    if not isinstance(username, str) or not isinstance(password, str):\n        raise TypeError('username and password must be strings')\n    if age < 18 or age > 65:\n        return False\n    if len(username) < 3 or len(username) > 16:\n        return False\n    if username[0] not in ascii_letters:\n        return False\n    if not all((char in ascii_letters + digits - '_' for char in username)):\n        return False\n    if len(password) < 8 or len(password) > 32:\n        return False\n    if not all((32 <= ord(char) <= 126 for char in password)):\n        return False\n    return any((char in ascii_letters for char in password)) and any((char in digits for char in password))\n",
+    "source_fingerprint": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:18",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "1899d048b654d635691cfaabd24dc729a3af3c5c6521758b857e23d8762ae6b7",
+    "mutant_id": "0df7b6549b34fc885ab357821998000ea1a33434dd5e8891f360f60e63e223db",
+    "operator": "constant",
+    "original_expression": "Constant(value=1)",
+    "replacement_expression": "Constant(value=2)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 2 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "orelse",
+        0
+      ],
+      [
+        "body",
+        0
+      ],
+      [
+        "value",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "21:19",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "357ee27da3b770252d39a2aa5f79f6d0f7c8230639f44521dc06df4035c442e2",
+    "mutant_id": "1122be733b2d218fe663f7d3c96df0541229447ab746be3573d3a851114c8314",
+    "operator": "constant",
+    "original_expression": "Constant(value=5)",
+    "replacement_expression": "Constant(value=6)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 6\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "18:19",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "31e2d5da5e64ff9d4a2975b63050ee1cb7686db0ebcc9bd25945b27646524eb8",
+    "mutant_id": "182ece7b3a0793b47873dd77eea7f4e3cb3ffc9a4418f9352f37dde48e76e0ff",
+    "operator": "constant",
+    "original_expression": "Constant(value=10)",
+    "replacement_expression": "Constant(value=11)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 11:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:23",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "19c6a54e0a8e5c6b2bae61cd815082b3a7a6adad194ef7085309c61c668110f1",
+    "mutant_id": "20016990293fcd90f8a48ee8dd52f4c66d789de2a6e954b2446b5b7506231c34",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity >= 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "5db0bb8780b14622c9d5f61e9b6b68c0552c6a3d00ae3981f2403dbb94f72c33",
+    "mutant_id": "29e6ded6dcd38e17ab9f307069a55dae13aae4ece493945644884fee7b7797e3",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "replacement_expression": "LtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity <= 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        1
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "6:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "07ce352628622f351bb4efe844cdb8919fd7014bfc5ff96087d38f086b70ee49",
+    "mutant_id": "2fdf1b90c6c5bbe1f6198a432eaccc17026f509c4a4f99ef4041c937964302f3",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) and isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "27:12",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "32ae0de35a15691f33f5909852112d70a6387055a1fa61a530884039192b290e",
+    "mutant_id": "30695451fc11b26b5e51754f0943e9f6ee2b2021b4e1df1094343ec43696ac95",
+    "operator": "arithmetic",
+    "original_expression": "Mult()",
+    "replacement_expression": "FloorDiv()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents // quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "body",
+        0
+      ],
+      [
+        "value",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "25:20",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "6abdfe7d80588d6b31ffadbda98fce1b89b8d76026261b854d106436d1c07493",
+    "mutant_id": "322938b6e0ae3d5da9317f7dab7cafa71bd9bb99681c9e5e7b153f7d1ccc9afd",
+    "operator": "constant",
+    "original_expression": "Constant(value=5)",
+    "replacement_expression": "Constant(value=6)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 6\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "8d554c7ea2a16c7f1279a07f3f9417c5f334c6b9161c23885fcefd91b65c3568",
+    "mutant_id": "391a24b209cbae76c604807e2e0363e397ae2425a78b4d2043d25dcf6b63c4f3",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 and unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:31",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "1e1d3834ed6c6015434c26e794dbc8c64b729b3cfc0560df3f314fda56984465",
+    "mutant_id": "4336ef7a29d6b72e4119fba8a190e27b7b397a889b74949b56f2aa4172703683",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents >= 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:50",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "c7dcd9ad3d7c5a6fb37d7788eeb5c7bf7c262474f94d572d59ae6761006730fd",
+    "mutant_id": "492892c248df1fe950eef7678ea014d31a36f8d4b4159265ed6a88aa3d1bc50b",
+    "operator": "constant",
+    "original_expression": "Constant(value=100000)",
+    "replacement_expression": "Constant(value=100001)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100001:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "18:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "76a5ebfda99b5a272a0c8c482dd07f248871e0f72e948cd3c46a316ebb7b5f8a",
+    "mutant_id": "4a654e3587b0b8351b13084afa081a86f0053c864103cbc0e0e79add698ae304",
+    "operator": "boundary",
+    "original_expression": "GtE()",
+    "replacement_expression": "Gt()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity > 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "28:11",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "24ff660186b9804c0252376fad66bdba80233a27cb8e0e00d07cc27e5a444c74",
+    "mutant_id": "583cb6a96345ad9181f2bcd9fd44edef1495716cc16d2df0a79b75da7b84a4cc",
+    "operator": "arithmetic",
+    "original_expression": "Mult()",
+    "replacement_expression": "FloorDiv()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross // (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "orelse",
+        0
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "20:21",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "6cce7dd00973a8aae675939c107b5230f0db035270ffcbe4d47431d41d441cb4",
+    "mutant_id": "66ce933dec03b79e3a2e27312eaa7730620252c13684ec328ceed0b1ba7be6c1",
+    "operator": "constant",
+    "original_expression": "Constant(value=5)",
+    "replacement_expression": "Constant(value=6)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 6:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "body",
+        0
+      ],
+      [
+        "value",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "19:19",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "f74d4daa80a04b21d9ec45f09e188c51847686756484e66a8252205b5995c334",
+    "mutant_id": "6c92b44d740fab268df35c0b2ce18e8656344fc3017f23a90ffb35c516df63af",
+    "operator": "constant",
+    "original_expression": "Constant(value=10)",
+    "replacement_expression": "Constant(value=11)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 11\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "right",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "28:39",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "d2444d49456ceee10026dc03d04cb884551f8d0b11a883f282d79929d2739311",
+    "mutant_id": "814802c924490d2225955d81dff0dc65dbe7af99fa3e39e97864b26118689966",
+    "operator": "constant",
+    "original_expression": "Constant(value=100)",
+    "replacement_expression": "Constant(value=101)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 101\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "e913e4d2b43fce9fbf3f3b8f771e83d3553790624d5c7df93b3bb664ca965a2e",
+    "mutant_id": "85533a45fce3b11097ee1fb5e2c61afa76811c2c7876205d36036a3fe3408986",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 and quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        5
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "15:34",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "e93f113edf06ed9efb662c64822d4b6655f40b303718c6756d7e6af38cca68e1",
+    "mutant_id": "951d30f49e8908566f4273dcb0e58d0c1b6b368eadec059606efc66758d98ac9",
+    "operator": "constant",
+    "original_expression": "Constant(value=100)",
+    "replacement_expression": "Constant(value=101)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 101:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "orelse",
+        0
+      ],
+      [
+        "orelse",
+        0
+      ],
+      [
+        "value",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "23:19",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "68311a200db4e10ba091b9b8b3fa9070677bada8d19b85b9fb4774717116b863",
+    "mutant_id": "9b3a4e758e2d8f9477eb0d6d116089ad59b4674bc3eb9609204da29771b0f5ba",
+    "operator": "constant",
+    "original_expression": "Constant(value=0)",
+    "replacement_expression": "Constant(value=1)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 1\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "body",
+        0
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "25:8",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "b7f1e55746abc5c69cb1646819a34f2642d3db1475f257d648a217748d865957",
+    "mutant_id": "a72aecbd5a0dfb9b1fcf2581e24968fed1a9641c1930e68be172588e86eb28c9",
+    "operator": "arithmetic",
+    "original_expression": "Add()",
+    "replacement_expression": "Sub()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount -= 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "right",
+        null
+      ],
+      [
+        "left",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "28:20",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "7d3b0806f7e3e10a8f062a4dc46d426a449ef7b3b0c2f295375714af3123d58c",
+    "mutant_id": "ba58013458232d716fa7bf5f87ee01d3c49f46fe56c7607026218c6b107c8507",
+    "operator": "constant",
+    "original_expression": "Constant(value=100)",
+    "replacement_expression": "Constant(value=101)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (101 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "right",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "28:20",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "4ba63df9911b86b90f9339ed3532086a765e9fbc537e390c0f7d75d3d435b003",
+    "mutant_id": "d14d8415a67542ee66e518a0bec05303ce281bfd1268b03d4cb767fc94143d07",
+    "operator": "arithmetic",
+    "original_expression": "Sub()",
+    "replacement_expression": "Add()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 + discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:26",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "c2f9a49dfa62810264e4381e872a2eb2521c8e78a3f3e3dbe2e334bb46d8d151",
+    "mutant_id": "d6d2ae41ee4ac78c68354693544c04a0fda468e356cb822334dbf94daa1b93aa",
+    "operator": "constant",
+    "original_expression": "Constant(value=0)",
+    "replacement_expression": "Constant(value=1)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 1 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        9
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "28:11",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "95858c54297800cdeb785f18ac01a24b063e3b950face3989a2c7d5aac7348ac",
+    "mutant_id": "e366a48e600f2ebefc0e0fbd8af5eac9b54ba12e9e38f7cf1d74a874c88a69ee",
+    "operator": "arithmetic",
+    "original_expression": "FloorDiv()",
+    "replacement_expression": "Mult()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) * 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "8:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "8ffdfdd5da1a6729d202beba8cfa8f143c5a7e44ac364127d10ff9f5d1a35f51",
+    "mutant_id": "ed08eb575820eb9d48088ed946c67136fac44cd1e3771ac9db2cddce98d6efd4",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) and isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "13:7",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "f793c5a72b01c77491e0bd20625f1ce9f08cf72bde81512e2d5144a5a3b2d493",
+    "mutant_id": "fad4c9af27a6391bc524558040b44e5015678d7baeaf6536168c89c4a2d679de",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "replacement_expression": "LtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents <= 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity >= 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        1
+      ],
+      [
+        "body",
+        6
+      ],
+      [
+        "orelse",
+        0
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "20:9",
+    "main_selected": true,
+    "module": "pricing",
+    "mutant_fingerprint": "afdb4e777cadb52aec66215bfd38ec46ef58d05b99fa15ae745a72b75a39f9d2",
+    "mutant_id": "fbf731b90b588dd53aefe89080737156878567c8a13b581e6bdfd0d8052fa258",
+    "operator": "boundary",
+    "original_expression": "GtE()",
+    "replacement_expression": "Gt()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M02: Integer-cent pricing and deterministic volume discounts.\"\"\"\n\ndef calculate_total(unit_price_cents: int, quantity: int, member: bool) -> int:\n    \"\"\"Return the final payable cents, rounded down after all discounts.\"\"\"\n    if not isinstance(unit_price_cents, int) or isinstance(unit_price_cents, bool):\n        raise TypeError('unit_price_cents must be an integer, not bool')\n    if not isinstance(quantity, int) or isinstance(quantity, bool):\n        raise TypeError('quantity must be an integer, not bool')\n    if not isinstance(member, bool):\n        raise TypeError('member must be a bool')\n    if unit_price_cents < 0 or unit_price_cents > 100000:\n        raise ValueError('unit price outside supported range')\n    if quantity < 1 or quantity > 100:\n        raise ValueError('quantity outside supported range')\n    if quantity >= 10:\n        discount = 10\n    elif quantity > 5:\n        discount = 5\n    else:\n        discount = 0\n    if member:\n        discount += 5\n    gross = unit_price_cents * quantity\n    return gross * (100 - discount) // 100\n",
+    "source_fingerprint": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "30:11",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "03f5757f74ed3710a6780fc02bb5c392248767c415ed67be7396b39413b04c52",
+    "mutant_id": "26e454c928d8747886f493ee845cd701455fa828e83d3642511e7129b582d0ec",
+    "operator": "arithmetic",
+    "original_expression": "Add()",
+    "replacement_expression": "Sub()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days - 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "right",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "30:32",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "ae71b0f35bce3621c860fa2546fdb7fd4ec97144a56bfc563efab989924e4059",
+    "mutant_id": "28145803eca3828277317f1393afacd596db9ee17c9ac650e997a4f3ef2e9402",
+    "operator": "constant",
+    "original_expression": "Constant(value=1)",
+    "replacement_expression": "Constant(value=2)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 2\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "23:7",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "8c376418e70cdb9e11f8d58e4a4b7aeeda01dab9a690e4434b1725b3928afdbd",
+    "mutant_id": "2e63f7b02c9042c03c5510e0806958b9cd0ba387a15319ace6ba2999095660af",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end and b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "23:26",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "48133ac9a3231a339adcd4a32fb70588cf979642b95b9f0e164463f54c3abc41",
+    "mutant_id": "369c6ae8643ff3823c1e0be0df9aed23ede49610124f50c65a39e611e1e764f5",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start >= b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        3
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "11:29",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "80bde1c82fb91ee74c8f0cb7fe060670af36dbaec60e3b64028731d406bfe837",
+    "mutant_id": "4ff0149191fd8e2894c8da611a228776a8eafa8e223b70cc5d5f42efc4b2c468",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year >= 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        3
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "11:21",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "4a60e0e62274e3d13d2cada527cbbfe997b1936a851cdbff3400bbdf8472aab5",
+    "mutant_id": "89cd6934c4466b941be51a3d574dd4fa48ab60868a524b17f9802d7f4f59aeff",
+    "operator": "constant",
+    "original_expression": "Constant(value=2000)",
+    "replacement_expression": "Constant(value=2001)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2001 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        3
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "11:7",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "f590d71ded6f11c85f5e057d357c98717ba65a66c4bd5e83d447e5d045afb078",
+    "mutant_id": "94fec6e26012a5e2a960b68d00782b9de3ccdd42eb8b2bcaa95c897f0e5695b3",
+    "operator": "boolean",
+    "original_expression": "Or()",
+    "replacement_expression": "And()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 and parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        8
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "left",
+        null
+      ],
+      [
+        "value",
+        null
+      ],
+      [
+        "op",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "30:12",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "0afdfc3d7da4e7a8de3329cfd957fec862a208903411b017b9a691d139119d01",
+    "mutant_id": "a2ea2689a38f31d50fb4734e4913289c26586f61df32adb8ed1374e3519102e0",
+    "operator": "arithmetic",
+    "original_expression": "Sub()",
+    "replacement_expression": "Add()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end + start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        3
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "11:7",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "a8108cdad60ff45f58f27dd77d01a87867ef7c6cab6e934e6e2007e21934ed25",
+    "mutant_id": "a73bc4dc169c342282e75bc52ecfcfda97e1a4e06222b9dc9c17518492f18467",
+    "operator": "boundary",
+    "original_expression": "Lt()",
+    "replacement_expression": "LtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year <= 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        4
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        0
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "23:7",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "900cc6d0e1a5b332101036c12e66aae01b45dee492a31c6c6f37d0edfb1ddb87",
+    "mutant_id": "bedde0328d5e43986fbbf594a3de8b8de5cff503222a328b4e954cee614e508a",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start >= a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "body",
+        0
+      ],
+      [
+        "value",
+        null
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "29:15",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "7d710a1acb0109375fbc0fa4ac8bf6d9d3a55688baaf391ee06716bbb32a4de1",
+    "mutant_id": "d1c2e8937b17093e11d379843126e9ef48d37b0c0c2a145dc8add0256e983832",
+    "operator": "constant",
+    "original_expression": "Constant(value=0)",
+    "replacement_expression": "Constant(value=1)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 1\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        4
+      ],
+      [
+        "body",
+        7
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "ops",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "28:7",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "e1f99e9e3dba56ecdfebde5e03c1a7a682d039764082fb2b12c6f265960c0876",
+    "mutant_id": "f099e2ad096895cc147e631b7a04015390817de79d5ef69ae58445f8097969fc",
+    "operator": "boundary",
+    "original_expression": "Gt()",
+    "replacement_expression": "GtE()",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2099:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start >= end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  },
+  {
+    "ast_path": [
+      [
+        "body",
+        3
+      ],
+      [
+        "body",
+        2
+      ],
+      [
+        "test",
+        null
+      ],
+      [
+        "values",
+        1
+      ],
+      [
+        "comparators",
+        0
+      ]
+    ],
+    "exclusion_reason": "",
+    "location": "11:43",
+    "main_selected": true,
+    "module": "intervals",
+    "mutant_fingerprint": "60992c897b838eb450066dd49ed910100b6b1d1df043e32ac1ebfdeade4af367",
+    "mutant_id": "ffc1d62aee8e5e51448fe954b59f4fb3900192d1ab53b390942f702402e139cd",
+    "operator": "constant",
+    "original_expression": "Constant(value=2099)",
+    "replacement_expression": "Constant(value=2100)",
+    "selection_exclusion": "",
+    "source": "\"\"\"M03: Inclusive overlap of strictly formatted Gregorian date intervals.\"\"\"\nfrom datetime import date\nimport re\n\ndef _parse_date(value: str) -> date:\n    if re.fullmatch('[0-9]{4}-[0-9]{2}-[0-9]{2}', value) is None:\n        raise ValueError('date must have exact ASCII YYYY-MM-DD format')\n    parsed = date.fromisoformat(value)\n    if parsed.year < 2000 or parsed.year > 2100:\n        raise ValueError('date outside supported range')\n    return parsed\n\ndef overlap_days(start_a: str, end_a: str, start_b: str, end_b: str) -> int:\n    \"\"\"Return the number of shared calendar dates, including both endpoints.\"\"\"\n    if not all((isinstance(value, str) for value in (start_a, end_a, start_b, end_b))):\n        raise TypeError('all date arguments must be strings')\n    a_start, a_end = (_parse_date(start_a), _parse_date(end_a))\n    b_start, b_end = (_parse_date(start_b), _parse_date(end_b))\n    if a_start > a_end or b_start > b_end:\n        raise ValueError('interval start must not follow its end')\n    start = max(a_start, b_start)\n    end = min(a_end, b_end)\n    if start > end:\n        return 0\n    return (end - start).days + 1\n",
+    "source_fingerprint": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "validation_status": "ELIGIBLE"
+  }
+]

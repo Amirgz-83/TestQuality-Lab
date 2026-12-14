@@ -1,0 +1,44 @@
+{
+  "author": "Amirhossein Goudarzi",
+  "budgets": [
+    10,
+    25,
+    50
+  ],
+  "created_utc": "2026-12-14T12:22:27.827588+00:00",
+  "dependencies": {
+    "attrs": "26.1.0",
+    "coverage": "7.13.3",
+    "hypothesis": "6.135.20",
+    "sortedcontainers": "2.4.0"
+  },
+  "execution_order_seed": 4242,
+  "hardware": {
+    "cpu_model": "Intel(R) Core(TM) i5-9400F CPU @ 2.90GHz",
+    "logical_cpus": 6,
+    "machine_architecture": "AMD64",
+    "physical_memory_bytes": 17114857472
+  },
+  "max_mutants_per_module": 30,
+  "mutation_seed": 4242,
+  "phase": "MAIN",
+  "pilot_included": false,
+  "platform": "Windows-10-10.0.19043-SP0",
+  "protocol_normalized_sha256": "d2fbc4a25422972ce8153848af61b0ef2769a943795289b51405cbf178ee3f02",
+  "protocol_sha256": "08d5d9c193ffede826387cc9147d7adc50a432879f6a7b3107eb16a0761c0f54",
+  "python": "3.12.2",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "source_commit": "19e807acc8c589b916be9532873654184cb0beb1",
+  "source_sha256": {
+    "intervals": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "pricing": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "validator": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae"
+  },
+  "timeout_seconds": 5.0,
+  "timing_repetitions": 5,
+  "warmups": 1
+}

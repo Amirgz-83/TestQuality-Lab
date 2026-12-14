@@ -1,0 +1,8410 @@
+[
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      48100,
+      44800,
+      44000,
+      43600,
+      43400
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 44000,
+    "missing_branches": [
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-101-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 81.25,
+    "covered_branches": 13,
+    "covered_statements": 17,
+    "duration_ns": [
+      22300,
+      19300,
+      17700,
+      17600,
+      17300
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 85.0,
+    "median_duration_ns": 17700,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      11,
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-303-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 16,
+    "covered_statements": 19,
+    "duration_ns": [
+      132800,
+      127300,
+      127200,
+      127600,
+      126200
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 127300,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-101-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      10300,
+      8100,
+      7500,
+      7300,
+      7300
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 7500,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-101-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 60.0,
+    "covered_branches": 6,
+    "covered_statements": 17,
+    "duration_ns": [
+      53000,
+      49900,
+      48500,
+      48200,
+      48000
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      30
+    ],
+    "line_coverage": 80.95238095238095,
+    "median_duration_ns": 48500,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        28,
+        29
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19,
+      29
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-303-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      127100,
+      122600,
+      120900,
+      120600,
+      120600
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 120900,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-202-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      39600,
+      36800,
+      35500,
+      35200,
+      35400
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 35500,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-202-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      11000,
+      8600,
+      7800,
+      9400,
+      17600
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 9400,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-202-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      121400,
+      116300,
+      114600,
+      114500,
+      114900
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 114900,
+    "missing_branches": [
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-101-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 56.25,
+    "covered_branches": 9,
+    "covered_statements": 12,
+    "duration_ns": [
+      38900,
+      37000,
+      36600,
+      36600,
+      36200
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 63.1578947368421,
+    "median_duration_ns": 36600,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-202-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      180500,
+      174100,
+      173300,
+      173400,
+      173200
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 173400,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-303-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 16,
+    "covered_statements": 19,
+    "duration_ns": [
+      134000,
+      130600,
+      128500,
+      128400,
+      128100
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 128500,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-303-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      178400,
+      173400,
+      174600,
+      173600,
+      173500
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 173600,
+    "missing_branches": [
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-303-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 17,
+    "duration_ns": [
+      76800,
+      73400,
+      72900,
+      72400,
+      72000
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26
+    ],
+    "line_coverage": 89.47368421052632,
+    "median_duration_ns": 72900,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-202-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 19,
+    "duration_ns": [
+      22300,
+      18900,
+      18700,
+      18600,
+      18200
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 95.0,
+    "median_duration_ns": 18700,
+    "missing_branches": [
+      [
+        8,
+        9
+      ]
+    ],
+    "missing_lines": [
+      9
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-303-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 60.0,
+    "covered_branches": 6,
+    "covered_statements": 17,
+    "duration_ns": [
+      124500,
+      120700,
+      120100,
+      119600,
+      119600
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 80.95238095238095,
+    "median_duration_ns": 120100,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19,
+      24
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-202-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 60.0,
+    "covered_branches": 6,
+    "covered_statements": 17,
+    "duration_ns": [
+      51900,
+      49000,
+      49600,
+      48600,
+      48800
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 80.95238095238095,
+    "median_duration_ns": 49000,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19,
+      24
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-202-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      75600,
+      72600,
+      71600,
+      71600,
+      71400
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 71600,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-202-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 19,
+    "duration_ns": [
+      42100,
+      36300,
+      36700,
+      35200,
+      35600
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 95.0,
+    "median_duration_ns": 36300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ]
+    ],
+    "missing_lines": [
+      9
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-101-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      152600,
+      148200,
+      148100,
+      147000,
+      147400
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 148100,
+    "missing_branches": [
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-202-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      223700,
+      216300,
+      215600,
+      217200,
+      216000
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 216300,
+    "missing_branches": [
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-303-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 18,
+    "duration_ns": [
+      68100,
+      64400,
+      63500,
+      63200,
+      63200
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "line_coverage": 94.73684210526316,
+    "median_duration_ns": 63500,
+    "missing_branches": [
+      [
+        15,
+        16
+      ]
+    ],
+    "missing_lines": [
+      16
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-303-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      52800,
+      49400,
+      48700,
+      48600,
+      47800
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 48700,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      9,
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-303-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      162900,
+      155900,
+      155000,
+      154100,
+      154000
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 155000,
+    "missing_branches": [
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-101-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 10,
+    "covered_statements": 21,
+    "duration_ns": [
+      234400,
+      227700,
+      227000,
+      226000,
+      226600
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 227000,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-202-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      230200,
+      225200,
+      223400,
+      223300,
+      223700
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 223700,
+    "missing_branches": [
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-303-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 18,
+    "duration_ns": [
+      66000,
+      62900,
+      62300,
+      61700,
+      61500
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "line_coverage": 94.73684210526316,
+    "median_duration_ns": 62300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ]
+    ],
+    "missing_lines": [
+      9
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-101-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      76100,
+      74200,
+      72100,
+      72000,
+      72100
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 72100,
+    "missing_branches": [
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-101-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 18,
+    "duration_ns": [
+      22000,
+      18700,
+      18000,
+      17700,
+      17700
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 90.0,
+    "median_duration_ns": 18000,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "missing_lines": [
+      9,
+      16
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-101-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 10,
+    "covered_statements": 21,
+    "duration_ns": [
+      227100,
+      218900,
+      218000,
+      216800,
+      217200
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 218000,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-101-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 18,
+    "duration_ns": [
+      42100,
+      37600,
+      36900,
+      36600,
+      36600
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 90.0,
+    "median_duration_ns": 36900,
+    "missing_branches": [
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-202-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 18,
+    "duration_ns": [
+      42300,
+      37700,
+      37200,
+      37400,
+      36900
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 90.0,
+    "median_duration_ns": 37400,
+    "missing_branches": [
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-101-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 81.25,
+    "covered_branches": 13,
+    "covered_statements": 17,
+    "duration_ns": [
+      21400,
+      18600,
+      17900,
+      17600,
+      17600
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 85.0,
+    "median_duration_ns": 17900,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-202-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      11000,
+      8300,
+      7700,
+      7500,
+      7400
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 7700,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      14,
+      21,
+      25
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-303-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      20500,
+      17500,
+      17200,
+      17000,
+      17000
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 17200,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-303-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 56.25,
+    "covered_branches": 9,
+    "covered_statements": 12,
+    "duration_ns": [
+      95900,
+      93800,
+      95000,
+      93400,
+      93400
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 63.1578947368421,
+    "median_duration_ns": 93800,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-202-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 15,
+    "duration_ns": [
+      31000,
+      29400,
+      29200,
+      28600,
+      28700
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "line_coverage": 78.94736842105263,
+    "median_duration_ns": 29200,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      18
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-101-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 15,
+    "duration_ns": [
+      8300,
+      6900,
+      6500,
+      6300,
+      6300
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 75.0,
+    "median_duration_ns": 6500,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      11,
+      14,
+      16
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-202-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      118200,
+      117000,
+      112300,
+      112700,
+      111900
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 112700,
+    "missing_branches": [
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-303-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 19,
+    "duration_ns": [
+      38200,
+      34300,
+      33500,
+      34700,
+      33400
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 95.0,
+    "median_duration_ns": 34300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ]
+    ],
+    "missing_lines": [
+      9
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-101-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      104600,
+      100100,
+      99400,
+      98600,
+      97700
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 99400,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-202-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 81.25,
+    "covered_branches": 13,
+    "covered_statements": 17,
+    "duration_ns": [
+      21400,
+      18700,
+      18100,
+      17900,
+      18400
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 85.0,
+    "median_duration_ns": 18400,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      11,
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-101-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      10700,
+      8600,
+      8200,
+      7600,
+      7400
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      13,
+      15,
+      16,
+      18,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 8200,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      14,
+      19
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-303-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      37500,
+      34400,
+      34000,
+      34000,
+      33600
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      22,
+      23,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 34000,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      18,
+      20,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-202-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      185900,
+      182100,
+      181700,
+      183000,
+      181100
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 182100,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-202-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      51400,
+      48500,
+      48200,
+      47400,
+      47300
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 48200,
+    "missing_branches": [
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      12,
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-101-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 16,
+    "covered_statements": 19,
+    "duration_ns": [
+      149300,
+      173800,
+      146100,
+      144500,
+      143100
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 146100,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-202-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 70.0,
+    "covered_branches": 7,
+    "covered_statements": 18,
+    "duration_ns": [
+      239500,
+      235500,
+      235900,
+      234000,
+      235400
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 85.71428571428571,
+    "median_duration_ns": 235500,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-303-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      85600,
+      84300,
+      83500,
+      83100,
+      84500
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 84300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-101-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 18,
+    "duration_ns": [
+      69600,
+      60500,
+      59100,
+      69800,
+      57800
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 90.0,
+    "median_duration_ns": 60500,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-101-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      244900,
+      237500,
+      236700,
+      237400,
+      236400
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 237400,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-202-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 15,
+    "duration_ns": [
+      18900,
+      15800,
+      15300,
+      15200,
+      15300
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 75.0,
+    "median_duration_ns": 15300,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      11,
+      14,
+      16
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-202-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      10300,
+      7800,
+      7200,
+      7000,
+      6900
+    ],
+    "executed_branches": [
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      8,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 7200,
+    "missing_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      7,
+      9,
+      11,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-303-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 16,
+    "duration_ns": [
+      11100,
+      7900,
+      7600,
+      7300,
+      7200
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      15,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 80.0,
+    "median_duration_ns": 7600,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      9,
+      14,
+      16,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-101-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 81.25,
+    "covered_branches": 13,
+    "covered_statements": 17,
+    "duration_ns": [
+      36500,
+      44600,
+      32600,
+      32000,
+      32000
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 85.0,
+    "median_duration_ns": 32600,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-303-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      29600,
+      27400,
+      26500,
+      25900,
+      26200
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 26500,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-101-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 81.25,
+    "covered_branches": 13,
+    "covered_statements": 17,
+    "duration_ns": [
+      11700,
+      9000,
+      8600,
+      8300,
+      9800
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 85.0,
+    "median_duration_ns": 9000,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      11,
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-101-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      118000,
+      119600,
+      113200,
+      112400,
+      112700
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 113200,
+    "missing_branches": [
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-101-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      109700,
+      105900,
+      106000,
+      105200,
+      104000
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 105900,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      9,
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-303-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 70.0,
+    "covered_branches": 7,
+    "covered_statements": 18,
+    "duration_ns": [
+      54100,
+      51600,
+      50900,
+      50000,
+      50400
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 85.71428571428571,
+    "median_duration_ns": 50900,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-202-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      235200,
+      231400,
+      228600,
+      228300,
+      228300
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 228600,
+    "missing_branches": [
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-101-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 80.0,
+    "covered_branches": 8,
+    "covered_statements": 19,
+    "duration_ns": [
+      51300,
+      47800,
+      47100,
+      48500,
+      46200
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 90.47619047619048,
+    "median_duration_ns": 47800,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-101-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 16,
+    "covered_statements": 20,
+    "duration_ns": [
+      40500,
+      35700,
+      34900,
+      34800,
+      34700
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 34900,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-202-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      86300,
+      82900,
+      82600,
+      82100,
+      83900
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 82900,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-303-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 56.25,
+    "covered_branches": 9,
+    "covered_statements": 12,
+    "duration_ns": [
+      102100,
+      99300,
+      99300,
+      98600,
+      98100
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 63.1578947368421,
+    "median_duration_ns": 99300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-303-25",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 50.0,
+    "covered_branches": 5,
+    "covered_statements": 16,
+    "duration_ns": [
+      51200,
+      48100,
+      47400,
+      47400,
+      46700
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      30
+    ],
+    "line_coverage": 76.19047619047619,
+    "median_duration_ns": 47400,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        28,
+        29
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19,
+      24,
+      29
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-303-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 56.25,
+    "covered_branches": 9,
+    "covered_statements": 12,
+    "duration_ns": [
+      43000,
+      40700,
+      40400,
+      40300,
+      39900
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 63.1578947368421,
+    "median_duration_ns": 40400,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-303-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 100.0,
+    "covered_branches": 10,
+    "covered_statements": 21,
+    "duration_ns": [
+      104600,
+      100400,
+      99800,
+      99000,
+      99900
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 99900,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-101-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 100.0,
+    "covered_branches": 10,
+    "covered_statements": 21,
+    "duration_ns": [
+      225600,
+      219800,
+      218400,
+      218700,
+      218000
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 100.0,
+    "median_duration_ns": 218700,
+    "missing_branches": [],
+    "missing_lines": [],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-101-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 75.0,
+    "covered_branches": 12,
+    "covered_statements": 15,
+    "duration_ns": [
+      29500,
+      26700,
+      26100,
+      25600,
+      25400
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26
+    ],
+    "line_coverage": 78.94736842105263,
+    "median_duration_ns": 26100,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      16,
+      18,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-boundary-303-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 62.5,
+    "covered_branches": 10,
+    "covered_statements": 13,
+    "duration_ns": [
+      27900,
+      25300,
+      24900,
+      24500,
+      24500
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      17,
+      19,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 68.42105263157895,
+    "median_duration_ns": 24900,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      11,
+      16,
+      18,
+      20,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-property-303-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      35100,
+      33100,
+      33000,
+      32800,
+      32600
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 33000,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-101-10",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 68.75,
+    "covered_branches": 11,
+    "covered_statements": 14,
+    "duration_ns": [
+      181400,
+      177100,
+      175300,
+      174900,
+      174800
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        17,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        19,
+        22
+      ],
+      [
+        22,
+        24
+      ],
+      [
+        24,
+        26
+      ]
+    ],
+    "executed_lines": [
+      3,
+      6,
+      8,
+      10,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      22,
+      24,
+      26
+    ],
+    "line_coverage": 73.6842105263158,
+    "median_duration_ns": 175300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        22,
+        23
+      ],
+      [
+        24,
+        25
+      ]
+    ],
+    "missing_lines": [
+      9,
+      11,
+      16,
+      23,
+      25
+    ],
+    "module": "validator",
+    "source_sha256": "a15d8d9ea1edb23676c523ba52ff972364135ef8c3203b9cdfa4429bfa497cae",
+    "suite_id": "validator-example-101-50",
+    "total_branches": 16,
+    "total_statements": 19
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 90.0,
+    "covered_branches": 9,
+    "covered_statements": 20,
+    "duration_ns": [
+      201400,
+      193200,
+      192000,
+      192000,
+      193500
+    ],
+    "executed_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      18,
+      19,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 95.23809523809524,
+    "median_duration_ns": 193200,
+    "missing_branches": [
+      [
+        11,
+        12
+      ]
+    ],
+    "missing_lines": [
+      12
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-property-202-50",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 19,
+    "duration_ns": [
+      40400,
+      36700,
+      35800,
+      35600,
+      35100
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 95.0,
+    "median_duration_ns": 35800,
+    "missing_branches": [
+      [
+        8,
+        9
+      ]
+    ],
+    "missing_lines": [
+      9
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-boundary-303-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 18,
+    "duration_ns": [
+      37000,
+      33400,
+      32700,
+      32500,
+      32600
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 90.0,
+    "median_duration_ns": 32700,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      9,
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-example-202-50",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 81.25,
+    "covered_branches": 13,
+    "covered_statements": 17,
+    "duration_ns": [
+      11900,
+      9200,
+      8400,
+      8100,
+      7900
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 85.0,
+    "median_duration_ns": 8400,
+    "missing_branches": [
+      [
+        10,
+        11
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      11,
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-202-10",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 87.5,
+    "covered_branches": 14,
+    "covered_statements": 18,
+    "duration_ns": [
+      22900,
+      19200,
+      18400,
+      18400,
+      18500
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 90.0,
+    "median_duration_ns": 18500,
+    "missing_branches": [
+      [
+        13,
+        14
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "missing_lines": [
+      14,
+      21
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-202-25",
+    "total_branches": 16,
+    "total_statements": 20
+  },
+  {
+    "actual_input_count": 10,
+    "branch_coverage": 70.0,
+    "covered_branches": 7,
+    "covered_statements": 18,
+    "duration_ns": [
+      55300,
+      50800,
+      50300,
+      49700,
+      49500
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        24
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 85.71428571428571,
+    "median_duration_ns": 50300,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-boundary-202-10",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 25,
+    "branch_coverage": 60.0,
+    "covered_branches": 6,
+    "covered_statements": 17,
+    "duration_ns": [
+      123000,
+      119700,
+      118100,
+      118100,
+      118400
+    ],
+    "executed_branches": [
+      [
+        8,
+        10
+      ],
+      [
+        11,
+        13
+      ],
+      [
+        18,
+        21
+      ],
+      [
+        23,
+        26
+      ],
+      [
+        28,
+        29
+      ],
+      [
+        28,
+        30
+      ]
+    ],
+    "executed_lines": [
+      3,
+      4,
+      7,
+      8,
+      10,
+      11,
+      13,
+      16,
+      18,
+      21,
+      22,
+      23,
+      26,
+      27,
+      28,
+      29,
+      30
+    ],
+    "line_coverage": 80.95238095238095,
+    "median_duration_ns": 118400,
+    "missing_branches": [
+      [
+        8,
+        9
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        23,
+        24
+      ]
+    ],
+    "missing_lines": [
+      9,
+      12,
+      19,
+      24
+    ],
+    "module": "intervals",
+    "source_sha256": "a6cb646f5ced16cffaab2593d25bf23ff232adfa5fd8d599274b644b7ec323f1",
+    "suite_id": "intervals-example-303-25",
+    "total_branches": 10,
+    "total_statements": 21
+  },
+  {
+    "actual_input_count": 50,
+    "branch_coverage": 93.75,
+    "covered_branches": 15,
+    "covered_statements": 19,
+    "duration_ns": [
+      41300,
+      37300,
+      36500,
+      36400,
+      36000
+    ],
+    "executed_branches": [
+      [
+        6,
+        7
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        8,
+        10
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        10,
+        13
+      ],
+      [
+        13,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        15,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        18,
+        20
+      ],
+      [
+        20,
+        21
+      ],
+      [
+        20,
+        23
+      ],
+      [
+        24,
+        25
+      ],
+      [
+        24,
+        27
+      ]
+    ],
+    "executed_lines": [
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      23,
+      24,
+      25,
+      27,
+      28
+    ],
+    "line_coverage": 95.0,
+    "median_duration_ns": 36500,
+    "missing_branches": [
+      [
+        13,
+        14
+      ]
+    ],
+    "missing_lines": [
+      14
+    ],
+    "module": "pricing",
+    "source_sha256": "954567a1aa88ed198272c6007d152db59c7bd93bd93842abfc8ade43b51bcc5e",
+    "suite_id": "pricing-property-303-50",
+    "total_branches": 16,
+    "total_statements": 20
+  }
+]
