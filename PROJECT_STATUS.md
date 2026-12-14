@@ -1,43 +1,65 @@
 ﻿# Project Status
 
 Author: Amirhossein Goudarzi
-
-Project ID: TQL-001
 Project: TestQuality Lab
+Project ID: TQL-001
 Start date: 2026-12-14
-Version: 0.1.0
-Current phase: Research Design
+Version: 0.2.0
+Current phase: Implementation
 Progress: 10/31 tasks (32.3%)
 
-## Completed Phase
+## Completed Phases
 
-Phase 0 - Initialization
+### Phase 0 - Initialization
 
-- TASK-001: System assessment
-- TASK-002: Local environment setup
-- TASK-003: GitHub repository setup
-- TASK-004: Google Drive workspace setup
-- TASK-005: Documentation synchronization
+- System assessment
+- Local development environment
+- GitHub repository setup
+- Google Drive workspace setup
+- Versioned documentation export
+
+### Phase 1 - Research Design
+
+- TASK-006: Preliminary literature review
+- TASK-007: Research proposal
+- TASK-008: Research questions
+- TASK-009: Research hypotheses
+- TASK-010: Pre-pilot experimental protocol
 
 ## Current Phase
 
-Phase 1 - Research Design
+Phase 2 - Implementation
 
-## Upcoming Activities
+## Upcoming Tasks
 
-- Literature review
-- Research proposal
-- Research questions
-- Research hypotheses
-- Experimental protocol
+- TASK-011: Software architecture
+- TASK-012: Core modules
+- TASK-013: Unit tests
+- TASK-014: Boundary tests
+- TASK-015: Property-based tests
+- TASK-016: Continuous integration
 
-## Development Environment
+Mutation engine development and pilot validation
+will be integrated into the implementation and
+experimental evaluation workflow.
 
-- Windows 10 x64
-- Python 3.12.2
-- Dedicated Python virtual environment
-- Git and Visual Studio Code
-- Main development branch: main
+## Academic Identity
+
+- Author: Amirhossein Goudarzi
+- Research area: Empirical Software Engineering
+- Documentation language: English
+- Citation metadata: CITATION.cff
+
+## Research Design
+
+- Three benchmark modules
+- Three input generation strategies
+- Three input-budget levels
+- Three predefined seed blocks
+- 81 planned baseline evaluations
+- Up to 30 eligible mutants per module
+- Shared specification-derived test oracles
+- Proposed AST-based mutation engine
 
 ## Repository
 
@@ -49,63 +71,28 @@ https://github.com/users/Amirgz-83/projects/2
 
 ## Documentation Workflow
 
-- GitHub is the primary version-controlled repository.
-- Google Drive stores versioned documentation snapshots.
-- Documentation export is automated using PowerShell.
-- Archives are generated from committed Git files.
-- Archive integrity is verified using SHA256.
-- Google Drive uploads are performed manually.
-- Live synchronization is not currently available.
+- GitHub is the primary repository.
+- Google Drive stores versioned snapshots.
+- PowerShell automates documentation export.
+- SHA256 checks support integrity verification.
+- Google Drive uploads remain manual.
+- Live synchronization is unavailable.
+- The previous uploaded snapshot is version 0.1.0.
+- Version 0.2.0 snapshot upload is pending.
 
-## Infrastructure Limitations
+## Known Limitations
 
-- Google Cloud Console returned HTTP 403.
-- Google Drive Desktop download returned HTTP 404.
-- A semi-automated export workflow was selected.
-- Initial archive integrity was successfully verified.
-- The final initialization snapshot was uploaded to Google Drive.
+- Google Cloud and Drive Desktop access failed.
+- Full-text literature review remains pending.
+- Mutation engine implementation remains pending.
+- Pilot validation remains pending.
+- The benchmark has limited external validity.
 
 ## Research Status
 
-No experiments have been conducted.
-No research findings are available.
+Research design documentation is complete.
 
-## Research Design Progress
+The protocol remains subject to pilot validation.
 
-- TASK-006: Preliminary literature review completed.
-- Four primary academic references documented.
-- Publication metadata and DOI references checked.
-- Full-text review remains a follow-up activity.
-- TASK-007: Research proposal documented.
-
-- Preliminary experimental design: 81 baseline evaluations.
-- Final experimental scale remains subject to pilot testing.
-- TASK-008: Research questions and operational definitions documented.
-
-- Three research questions defined.
-- Coverage similarity criteria specified.
-- Experimental metrics operationally defined.
-- TASK-009: Research hypotheses and evaluation criteria documented.
-- Three directional research hypotheses defined.
-- Practical evaluation thresholds documented.
-- Descriptive interpretation rules established.
-- TASK-010: Pre-pilot experimental protocol documented.
-
-## Academic Identity
-
-- Project author: Amirhossein Goudarzi
-- Research field: Empirical Software Engineering
-- Academic citation metadata: CITATION.cff
-- Documentation language: English
-
-## Experimental Design Decisions
-
-- A lightweight AST-based mutation engine is proposed.
-- The main design targets 81 test suite evaluations.
-- A maximum of 30 eligible mutants per module is proposed.
-- Main experimental seeds and input budgets are documented.
-- Primary comparisons use shared specification-based oracles.
-- Experimental data schemas have been defined.
-- Implementation and pilot validation remain pending.
-- Research design documentation is complete.
-- Phase transition and version 0.2.0 finalization are pending.
+No main experimental data have been collected.
+No empirical findings have been established.

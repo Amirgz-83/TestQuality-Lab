@@ -1,44 +1,142 @@
 ﻿# TestQuality Lab
 
+**An Empirical Evaluation of Software Test Quality
+Using Code Coverage and Mutation Testing**
+
 Author: Amirhossein Goudarzi
 
-## Overview
+Research field: Empirical Software Engineering
+
+Project ID: TQL-001
+
+Version: 0.2.0
+
+Status: Research design documented; implementation pending.
+
+## Abstract
 
 TestQuality Lab is a small-scale empirical software
 engineering project investigating the relationship
-between code coverage and mutation testing.
+between structural code coverage, mutation detection
+effectiveness, and execution cost.
+
+The proposed study compares conventional example-based,
+boundary-value, and property-based input generation
+strategies within a controlled Python benchmark.
+
+The research emphasizes transparent methodology,
+reproducibility, documented experimental controls,
+and cautious interpretation of empirical evidence.
+
+## Research Motivation
+
+High structural coverage does not necessarily imply
+that a test suite can detect incorrect software behavior.
+
+Mutation testing provides a complementary approach
+for evaluating the effectiveness of software tests.
+
+This project investigates these relationships within
+a limited and reproducible experimental environment.
 
 ## Research Questions
 
-- RQ1: What is the relationship between code coverage
-  and mutation score?
-- RQ2: Can test suites with similar coverage exhibit
-  different mutation detection capabilities?
-- RQ3: How do testing strategies compare in terms
-  of mutation detection effectiveness and execution cost?
+- RQ1: What is the relationship between structural
+  code coverage and mutation detection effectiveness?
 
-## Planned Methodology
+- RQ2: Can test suites with identical or similar
+  coverage exhibit different mutation detection
+  capabilities?
 
-- Conventional unit testing
-- Boundary-value testing
-- Property-based testing
-- Code coverage measurement
-- Mutation testing
-- Statistical and comparative analysis
+- RQ3: How do testing strategies compare under
+  controlled input budgets and execution costs?
 
-## Research Status
+## Proposed Methodology
 
-Initialization phase. No experimental results
-have been collected yet.
+- Three deterministic Python benchmark modules
+- Three input generation strategies
+- Input budgets of 10, 25, and 50 cases
+- Three predefined seed blocks
+- 81 planned baseline suite evaluations
+- Up to 30 eligible mutants per module
+- Specification-derived test oracles
+- AST-based first-order mutation analysis
+- Descriptive statistical evaluation
+
+The primary comparison isolates input selection
+effects using shared test oracles.
+
+The final experimental design remains subject
+to implementation and pilot validation.
+
+## Academic Documentation
+
+| Document | Description |
+| --- | --- |
+| [Literature Review](docs/LITERATURE_REVIEW.md) | Preliminary scientific background |
+| [Academic References](docs/REFERENCES.md) | Research publications and DOI references |
+| [Research Proposal](docs/RESEARCH_PROPOSAL.md) | Research objectives and methodology |
+| [Research Questions](docs/RESEARCH_QUESTIONS.md) | Operational definitions and evaluation criteria |
+| [Research Hypotheses](docs/RESEARCH_HYPOTHESES.md) | Predefined predictions and practical thresholds |
+| [Experimental Protocol](docs/EXPERIMENTAL_PROTOCOL.md) | Experimental procedures and reproducibility framework |
+
+## Research Roadmap
+
+- [x] Phase 0 - Initialization
+- [x] Phase 1 - Research design documentation
+- [ ] Phase 2 - Implementation
+- [ ] Phase 3 - Experimental evaluation
+- [ ] Phase 4 - Statistical analysis
+- [ ] Phase 5 - Final research documentation
+
+Detailed progress is available in:
+
+- [Project Checklist](CHECKLIST.md)
+- [Project Status](PROJECT_STATUS.md)
+- [Changelog](CHANGELOG.md)
 
 ## Development Environment
 
 - Python 3.12.2
+- Windows x64
 - Git
 - Visual Studio Code
-- Windows
+- Dedicated Python virtual environment
+
+Planned research tools include Coverage.py,
+Hypothesis, Pytest, and a lightweight AST-based
+mutation testing engine.
 
 ## Reproducibility
 
-Experimental protocols, dependencies, raw data,
-analysis scripts, and results will be version-controlled.
+The completed research artifact will preserve
+functional specifications, source code, prepared
+test inputs, mutant manifests, dependency versions,
+raw experimental data, and analysis scripts.
+
+## Citation
+
+Citation metadata is available in
+[CITATION.cff](CITATION.cff).
+
+## Research Status and Limitations
+
+This repository currently contains the proposed
+research design and academic documentation.
+
+Implementation and pilot validation remain pending.
+
+The preliminary literature review is not a
+systematic literature review.
+
+No main experimental data have been collected.
+No empirical conclusions have been established.
+
+This project is an academic portfolio research
+artifact, not a peer-reviewed publication.
+
+## Contact and Project Profile
+
+Amirhossein Goudarzi
+
+GitHub: https://github.com/Amirgz-83
